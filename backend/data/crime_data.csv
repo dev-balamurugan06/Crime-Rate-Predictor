@@ -1,0 +1,2601 @@
+city,year,crime_type,crime_count
+Ahmedabad,2000,Murder,1182
+Ahmedabad,2001,Murder,1206
+Ahmedabad,2002,Murder,1163
+Ahmedabad,2003,Murder,1185
+Ahmedabad,2004,Murder,1193
+Ahmedabad,2005,Murder,1201
+Ahmedabad,2006,Murder,1251
+Ahmedabad,2007,Murder,1375
+Ahmedabad,2008,Murder,1332
+Ahmedabad,2009,Murder,1323
+Ahmedabad,2010,Murder,1306
+Ahmedabad,2011,Murder,1308
+Ahmedabad,2012,Murder,1255
+Ahmedabad,2013,Murder,1283
+Ahmedabad,2014,Murder,1336
+Ahmedabad,2015,Murder,1449
+Ahmedabad,2016,Murder,1510
+Ahmedabad,2017,Murder,1547
+Ahmedabad,2018,Murder,1580
+Ahmedabad,2019,Murder,1728
+Ahmedabad,2020,Murder,1874
+Ahmedabad,2021,Murder,1797
+Ahmedabad,2022,Murder,1746
+Ahmedabad,2023,Murder,1823
+Ahmedabad,2024,Murder,1755
+Ahmedabad,2025,Murder,1779
+Ahmedabad,2000,Theft,2584
+Ahmedabad,2001,Theft,2836
+Ahmedabad,2002,Theft,3106
+Ahmedabad,2003,Theft,3317
+Ahmedabad,2004,Theft,3626
+Ahmedabad,2005,Theft,3758
+Ahmedabad,2006,Theft,3881
+Ahmedabad,2007,Theft,3824
+Ahmedabad,2008,Theft,3946
+Ahmedabad,2009,Theft,3762
+Ahmedabad,2010,Theft,3602
+Ahmedabad,2011,Theft,3634
+Ahmedabad,2012,Theft,3646
+Ahmedabad,2013,Theft,3487
+Ahmedabad,2014,Theft,3616
+Ahmedabad,2015,Theft,3937
+Ahmedabad,2016,Theft,3894
+Ahmedabad,2017,Theft,3967
+Ahmedabad,2018,Theft,4298
+Ahmedabad,2019,Theft,4186
+Ahmedabad,2020,Theft,4026
+Ahmedabad,2021,Theft,4328
+Ahmedabad,2022,Theft,4294
+Ahmedabad,2023,Theft,4140
+Ahmedabad,2024,Theft,4261
+Ahmedabad,2025,Theft,4588
+Ahmedabad,2000,Robbery,552
+Ahmedabad,2001,Robbery,569
+Ahmedabad,2002,Robbery,621
+Ahmedabad,2003,Robbery,676
+Ahmedabad,2004,Robbery,699
+Ahmedabad,2005,Robbery,721
+Ahmedabad,2006,Robbery,742
+Ahmedabad,2007,Robbery,708
+Ahmedabad,2008,Robbery,768
+Ahmedabad,2009,Robbery,839
+Ahmedabad,2010,Robbery,844
+Ahmedabad,2011,Robbery,871
+Ahmedabad,2012,Robbery,890
+Ahmedabad,2013,Robbery,953
+Ahmedabad,2014,Robbery,960
+Ahmedabad,2015,Robbery,945
+Ahmedabad,2016,Robbery,1002
+Ahmedabad,2017,Robbery,973
+Ahmedabad,2018,Robbery,931
+Ahmedabad,2019,Robbery,944
+Ahmedabad,2020,Robbery,900
+Ahmedabad,2021,Robbery,874
+Ahmedabad,2022,Robbery,948
+Ahmedabad,2023,Robbery,901
+Ahmedabad,2024,Robbery,892
+Ahmedabad,2025,Robbery,964
+Ahmedabad,2000,Assault,1135
+Ahmedabad,2001,Assault,1114
+Ahmedabad,2002,Assault,1196
+Ahmedabad,2003,Assault,1147
+Ahmedabad,2004,Assault,1206
+Ahmedabad,2005,Assault,1195
+Ahmedabad,2006,Assault,1285
+Ahmedabad,2007,Assault,1226
+Ahmedabad,2008,Assault,1252
+Ahmedabad,2009,Assault,1270
+Ahmedabad,2010,Assault,1300
+Ahmedabad,2011,Assault,1416
+Ahmedabad,2012,Assault,1392
+Ahmedabad,2013,Assault,1382
+Ahmedabad,2014,Assault,1342
+Ahmedabad,2015,Assault,1347
+Ahmedabad,2016,Assault,1459
+Ahmedabad,2017,Assault,1434
+Ahmedabad,2018,Assault,1549
+Ahmedabad,2019,Assault,1499
+Ahmedabad,2020,Assault,1443
+Ahmedabad,2021,Assault,1573
+Ahmedabad,2022,Assault,1656
+Ahmedabad,2023,Assault,1765
+Ahmedabad,2024,Assault,1862
+Ahmedabad,2025,Assault,1889
+Ahmedabad,2000,Kidnapping,1301
+Ahmedabad,2001,Kidnapping,1328
+Ahmedabad,2002,Kidnapping,1274
+Ahmedabad,2003,Kidnapping,1337
+Ahmedabad,2004,Kidnapping,1346
+Ahmedabad,2005,Kidnapping,1437
+Ahmedabad,2006,Kidnapping,1365
+Ahmedabad,2007,Kidnapping,1385
+Ahmedabad,2008,Kidnapping,1507
+Ahmedabad,2009,Kidnapping,1471
+Ahmedabad,2010,Kidnapping,1404
+Ahmedabad,2011,Kidnapping,1480
+Ahmedabad,2012,Kidnapping,1598
+Ahmedabad,2013,Kidnapping,1644
+Ahmedabad,2014,Kidnapping,1568
+Ahmedabad,2015,Kidnapping,1542
+Ahmedabad,2016,Kidnapping,1695
+Ahmedabad,2017,Kidnapping,1651
+Ahmedabad,2018,Kidnapping,1734
+Ahmedabad,2019,Kidnapping,1880
+Ahmedabad,2020,Kidnapping,1882
+Ahmedabad,2021,Kidnapping,1837
+Ahmedabad,2022,Kidnapping,1761
+Ahmedabad,2023,Kidnapping,1858
+Ahmedabad,2024,Kidnapping,1889
+Ahmedabad,2025,Kidnapping,1945
+Ahmedabad,2000,Burglary,896
+Ahmedabad,2001,Burglary,978
+Ahmedabad,2002,Burglary,1031
+Ahmedabad,2003,Burglary,1037
+Ahmedabad,2004,Burglary,1048
+Ahmedabad,2005,Burglary,1062
+Ahmedabad,2006,Burglary,1040
+Ahmedabad,2007,Burglary,995
+Ahmedabad,2008,Burglary,1001
+Ahmedabad,2009,Burglary,1055
+Ahmedabad,2010,Burglary,1052
+Ahmedabad,2011,Burglary,1012
+Ahmedabad,2012,Burglary,1047
+Ahmedabad,2013,Burglary,1021
+Ahmedabad,2014,Burglary,985
+Ahmedabad,2015,Burglary,1010
+Ahmedabad,2016,Burglary,1098
+Ahmedabad,2017,Burglary,1072
+Ahmedabad,2018,Burglary,1061
+Ahmedabad,2019,Burglary,1065
+Ahmedabad,2020,Burglary,1048
+Ahmedabad,2021,Burglary,1085
+Ahmedabad,2022,Burglary,1140
+Ahmedabad,2023,Burglary,1084
+Ahmedabad,2024,Burglary,1131
+Ahmedabad,2025,Burglary,1078
+Ahmedabad,2000,Cyber Crime,258
+Ahmedabad,2001,Cyber Crime,283
+Ahmedabad,2002,Cyber Crime,291
+Ahmedabad,2003,Cyber Crime,283
+Ahmedabad,2004,Cyber Crime,304
+Ahmedabad,2005,Cyber Crime,304
+Ahmedabad,2006,Cyber Crime,317
+Ahmedabad,2007,Cyber Crime,334
+Ahmedabad,2008,Cyber Crime,334
+Ahmedabad,2009,Cyber Crime,364
+Ahmedabad,2010,Cyber Crime,380
+Ahmedabad,2011,Cyber Crime,390
+Ahmedabad,2012,Cyber Crime,419
+Ahmedabad,2013,Cyber Crime,445
+Ahmedabad,2014,Cyber Crime,450
+Ahmedabad,2015,Cyber Crime,444
+Ahmedabad,2016,Cyber Crime,438
+Ahmedabad,2017,Cyber Crime,472
+Ahmedabad,2018,Cyber Crime,515
+Ahmedabad,2019,Cyber Crime,555
+Ahmedabad,2020,Cyber Crime,598
+Ahmedabad,2021,Cyber Crime,638
+Ahmedabad,2022,Cyber Crime,641
+Ahmedabad,2023,Cyber Crime,616
+Ahmedabad,2024,Cyber Crime,621
+Ahmedabad,2025,Cyber Crime,648
+Ahmedabad,2000,Domestic Violence,2464
+Ahmedabad,2001,Domestic Violence,2362
+Ahmedabad,2002,Domestic Violence,2499
+Ahmedabad,2003,Domestic Violence,2594
+Ahmedabad,2004,Domestic Violence,2531
+Ahmedabad,2005,Domestic Violence,2411
+Ahmedabad,2006,Domestic Violence,2295
+Ahmedabad,2007,Domestic Violence,2194
+Ahmedabad,2008,Domestic Violence,2330
+Ahmedabad,2009,Domestic Violence,2440
+Ahmedabad,2010,Domestic Violence,2385
+Ahmedabad,2011,Domestic Violence,2491
+Ahmedabad,2012,Domestic Violence,2579
+Ahmedabad,2013,Domestic Violence,2663
+Ahmedabad,2014,Domestic Violence,2769
+Ahmedabad,2015,Domestic Violence,2831
+Ahmedabad,2016,Domestic Violence,2824
+Ahmedabad,2017,Domestic Violence,2950
+Ahmedabad,2018,Domestic Violence,3134
+Ahmedabad,2019,Domestic Violence,3050
+Ahmedabad,2020,Domestic Violence,2967
+Ahmedabad,2021,Domestic Violence,3055
+Ahmedabad,2022,Domestic Violence,3134
+Ahmedabad,2023,Domestic Violence,3163
+Ahmedabad,2024,Domestic Violence,3287
+Ahmedabad,2025,Domestic Violence,3148
+Ahmedabad,2000,Fraud,141
+Ahmedabad,2001,Fraud,146
+Ahmedabad,2002,Fraud,153
+Ahmedabad,2003,Fraud,146
+Ahmedabad,2004,Fraud,143
+Ahmedabad,2005,Fraud,149
+Ahmedabad,2006,Fraud,149
+Ahmedabad,2007,Fraud,156
+Ahmedabad,2008,Fraud,158
+Ahmedabad,2009,Fraud,172
+Ahmedabad,2010,Fraud,166
+Ahmedabad,2011,Fraud,162
+Ahmedabad,2012,Fraud,161
+Ahmedabad,2013,Fraud,162
+Ahmedabad,2014,Fraud,163
+Ahmedabad,2015,Fraud,167
+Ahmedabad,2016,Fraud,182
+Ahmedabad,2017,Fraud,194
+Ahmedabad,2018,Fraud,208
+Ahmedabad,2019,Fraud,218
+Ahmedabad,2020,Fraud,233
+Ahmedabad,2021,Fraud,249
+Ahmedabad,2022,Fraud,238
+Ahmedabad,2023,Fraud,231
+Ahmedabad,2024,Fraud,229
+Ahmedabad,2025,Fraud,250
+Ahmedabad,2000,Drug Trafficking,4467
+Ahmedabad,2001,Drug Trafficking,4462
+Ahmedabad,2002,Drug Trafficking,4612
+Ahmedabad,2003,Drug Trafficking,4627
+Ahmedabad,2004,Drug Trafficking,5042
+Ahmedabad,2005,Drug Trafficking,5114
+Ahmedabad,2006,Drug Trafficking,5254
+Ahmedabad,2007,Drug Trafficking,5629
+Ahmedabad,2008,Drug Trafficking,6050
+Ahmedabad,2009,Drug Trafficking,6430
+Ahmedabad,2010,Drug Trafficking,6859
+Ahmedabad,2011,Drug Trafficking,7210
+Ahmedabad,2012,Drug Trafficking,7698
+Ahmedabad,2013,Drug Trafficking,7721
+Ahmedabad,2014,Drug Trafficking,7973
+Ahmedabad,2015,Drug Trafficking,8033
+Ahmedabad,2016,Drug Trafficking,8343
+Ahmedabad,2017,Drug Trafficking,8396
+Ahmedabad,2018,Drug Trafficking,9175
+Ahmedabad,2019,Drug Trafficking,8804
+Ahmedabad,2020,Drug Trafficking,9355
+Ahmedabad,2021,Drug Trafficking,10147
+Ahmedabad,2022,Drug Trafficking,10519
+Ahmedabad,2023,Drug Trafficking,10705
+Ahmedabad,2024,Drug Trafficking,11159
+Ahmedabad,2025,Drug Trafficking,10688
+Chennai,2000,Murder,3470
+Chennai,2001,Murder,3605
+Chennai,2002,Murder,3674
+Chennai,2003,Murder,3966
+Chennai,2004,Murder,3941
+Chennai,2005,Murder,3753
+Chennai,2006,Murder,3697
+Chennai,2007,Murder,3714
+Chennai,2008,Murder,3843
+Chennai,2009,Murder,3968
+Chennai,2010,Murder,4174
+Chennai,2011,Murder,4064
+Chennai,2012,Murder,3995
+Chennai,2013,Murder,3820
+Chennai,2014,Murder,3801
+Chennai,2015,Murder,4161
+Chennai,2016,Murder,4291
+Chennai,2017,Murder,4585
+Chennai,2018,Murder,4957
+Chennai,2019,Murder,4823
+Chennai,2020,Murder,4930
+Chennai,2021,Murder,4842
+Chennai,2022,Murder,5018
+Chennai,2023,Murder,5379
+Chennai,2024,Murder,5294
+Chennai,2025,Murder,5356
+Chennai,2000,Theft,634
+Chennai,2001,Theft,625
+Chennai,2002,Theft,672
+Chennai,2003,Theft,687
+Chennai,2004,Theft,655
+Chennai,2005,Theft,696
+Chennai,2006,Theft,745
+Chennai,2007,Theft,807
+Chennai,2008,Theft,860
+Chennai,2009,Theft,858
+Chennai,2010,Theft,871
+Chennai,2011,Theft,857
+Chennai,2012,Theft,884
+Chennai,2013,Theft,883
+Chennai,2014,Theft,914
+Chennai,2015,Theft,891
+Chennai,2016,Theft,973
+Chennai,2017,Theft,1023
+Chennai,2018,Theft,1001
+Chennai,2019,Theft,1000
+Chennai,2020,Theft,1069
+Chennai,2021,Theft,1129
+Chennai,2022,Theft,1204
+Chennai,2023,Theft,1172
+Chennai,2024,Theft,1230
+Chennai,2025,Theft,1310
+Chennai,2000,Robbery,1513
+Chennai,2001,Robbery,1478
+Chennai,2002,Robbery,1582
+Chennai,2003,Robbery,1536
+Chennai,2004,Robbery,1656
+Chennai,2005,Robbery,1598
+Chennai,2006,Robbery,1624
+Chennai,2007,Robbery,1631
+Chennai,2008,Robbery,1783
+Chennai,2009,Robbery,1821
+Chennai,2010,Robbery,1876
+Chennai,2011,Robbery,1786
+Chennai,2012,Robbery,1816
+Chennai,2013,Robbery,1983
+Chennai,2014,Robbery,2092
+Chennai,2015,Robbery,2232
+Chennai,2016,Robbery,2232
+Chennai,2017,Robbery,2160
+Chennai,2018,Robbery,2200
+Chennai,2019,Robbery,2136
+Chennai,2020,Robbery,2170
+Chennai,2021,Robbery,2380
+Chennai,2022,Robbery,2516
+Chennai,2023,Robbery,2429
+Chennai,2024,Robbery,2567
+Chennai,2025,Robbery,2671
+Chennai,2000,Assault,3797
+Chennai,2001,Assault,3665
+Chennai,2002,Assault,3878
+Chennai,2003,Assault,4153
+Chennai,2004,Assault,4482
+Chennai,2005,Assault,4631
+Chennai,2006,Assault,4907
+Chennai,2007,Assault,5120
+Chennai,2008,Assault,5603
+Chennai,2009,Assault,6077
+Chennai,2010,Assault,5981
+Chennai,2011,Assault,6066
+Chennai,2012,Assault,6576
+Chennai,2013,Assault,6893
+Chennai,2014,Assault,6882
+Chennai,2015,Assault,7163
+Chennai,2016,Assault,7740
+Chennai,2017,Assault,7852
+Chennai,2018,Assault,7507
+Chennai,2019,Assault,7992
+Chennai,2020,Assault,8231
+Chennai,2021,Assault,7860
+Chennai,2022,Assault,8410
+Chennai,2023,Assault,8005
+Chennai,2024,Assault,8451
+Chennai,2025,Assault,8524
+Chennai,2000,Kidnapping,4467
+Chennai,2001,Kidnapping,4791
+Chennai,2002,Kidnapping,5125
+Chennai,2003,Kidnapping,5570
+Chennai,2004,Kidnapping,5949
+Chennai,2005,Kidnapping,6367
+Chennai,2006,Kidnapping,6204
+Chennai,2007,Kidnapping,6128
+Chennai,2008,Kidnapping,6124
+Chennai,2009,Kidnapping,6223
+Chennai,2010,Kidnapping,6251
+Chennai,2011,Kidnapping,6757
+Chennai,2012,Kidnapping,7221
+Chennai,2013,Kidnapping,7068
+Chennai,2014,Kidnapping,7166
+Chennai,2015,Kidnapping,7848
+Chennai,2016,Kidnapping,7905
+Chennai,2017,Kidnapping,7844
+Chennai,2018,Kidnapping,8388
+Chennai,2019,Kidnapping,8292
+Chennai,2020,Kidnapping,8283
+Chennai,2021,Kidnapping,8262
+Chennai,2022,Kidnapping,8545
+Chennai,2023,Kidnapping,9135
+Chennai,2024,Kidnapping,8908
+Chennai,2025,Kidnapping,8518
+Chennai,2000,Burglary,3067
+Chennai,2001,Burglary,3095
+Chennai,2002,Burglary,3131
+Chennai,2003,Burglary,3179
+Chennai,2004,Burglary,3409
+Chennai,2005,Burglary,3629
+Chennai,2006,Burglary,3884
+Chennai,2007,Burglary,4072
+Chennai,2008,Burglary,4251
+Chennai,2009,Burglary,4146
+Chennai,2010,Burglary,3959
+Chennai,2011,Burglary,4069
+Chennai,2012,Burglary,4157
+Chennai,2013,Burglary,4279
+Chennai,2014,Burglary,4682
+Chennai,2015,Burglary,4723
+Chennai,2016,Burglary,4746
+Chennai,2017,Burglary,4512
+Chennai,2018,Burglary,4460
+Chennai,2019,Burglary,4837
+Chennai,2020,Burglary,4738
+Chennai,2021,Burglary,5143
+Chennai,2022,Burglary,5109
+Chennai,2023,Burglary,5505
+Chennai,2024,Burglary,5357
+Chennai,2025,Burglary,5864
+Chennai,2000,Cyber Crime,2757
+Chennai,2001,Cyber Crime,2788
+Chennai,2002,Cyber Crime,2780
+Chennai,2003,Cyber Crime,2793
+Chennai,2004,Cyber Crime,2966
+Chennai,2005,Cyber Crime,3018
+Chennai,2006,Cyber Crime,2875
+Chennai,2007,Cyber Crime,3001
+Chennai,2008,Cyber Crime,3012
+Chennai,2009,Cyber Crime,3177
+Chennai,2010,Cyber Crime,3257
+Chennai,2011,Cyber Crime,3424
+Chennai,2012,Cyber Crime,3448
+Chennai,2013,Cyber Crime,3686
+Chennai,2014,Cyber Crime,3934
+Chennai,2015,Cyber Crime,3886
+Chennai,2016,Cyber Crime,3916
+Chennai,2017,Cyber Crime,3933
+Chennai,2018,Cyber Crime,4175
+Chennai,2019,Cyber Crime,4255
+Chennai,2020,Cyber Crime,4420
+Chennai,2021,Cyber Crime,4727
+Chennai,2022,Cyber Crime,4814
+Chennai,2023,Cyber Crime,5083
+Chennai,2024,Cyber Crime,5165
+Chennai,2025,Cyber Crime,5108
+Chennai,2000,Domestic Violence,828
+Chennai,2001,Domestic Violence,836
+Chennai,2002,Domestic Violence,869
+Chennai,2003,Domestic Violence,874
+Chennai,2004,Domestic Violence,914
+Chennai,2005,Domestic Violence,940
+Chennai,2006,Domestic Violence,915
+Chennai,2007,Domestic Violence,871
+Chennai,2008,Domestic Violence,936
+Chennai,2009,Domestic Violence,936
+Chennai,2010,Domestic Violence,1023
+Chennai,2011,Domestic Violence,983
+Chennai,2012,Domestic Violence,1014
+Chennai,2013,Domestic Violence,989
+Chennai,2014,Domestic Violence,977
+Chennai,2015,Domestic Violence,935
+Chennai,2016,Domestic Violence,958
+Chennai,2017,Domestic Violence,1032
+Chennai,2018,Domestic Violence,1078
+Chennai,2019,Domestic Violence,1158
+Chennai,2020,Domestic Violence,1118
+Chennai,2021,Domestic Violence,1229
+Chennai,2022,Domestic Violence,1261
+Chennai,2023,Domestic Violence,1331
+Chennai,2024,Domestic Violence,1399
+Chennai,2025,Domestic Violence,1493
+Chennai,2000,Fraud,2884
+Chennai,2001,Fraud,2929
+Chennai,2002,Fraud,3171
+Chennai,2003,Fraud,3242
+Chennai,2004,Fraud,3251
+Chennai,2005,Fraud,3254
+Chennai,2006,Fraud,3446
+Chennai,2007,Fraud,3640
+Chennai,2008,Fraud,3981
+Chennai,2009,Fraud,4064
+Chennai,2010,Fraud,4013
+Chennai,2011,Fraud,4140
+Chennai,2012,Fraud,4093
+Chennai,2013,Fraud,4461
+Chennai,2014,Fraud,4533
+Chennai,2015,Fraud,4494
+Chennai,2016,Fraud,4588
+Chennai,2017,Fraud,4957
+Chennai,2018,Fraud,4912
+Chennai,2019,Fraud,5367
+Chennai,2020,Fraud,5831
+Chennai,2021,Fraud,6250
+Chennai,2022,Fraud,5940
+Chennai,2023,Fraud,5805
+Chennai,2024,Fraud,6072
+Chennai,2025,Fraud,6585
+Chennai,2000,Drug Trafficking,2674
+Chennai,2001,Drug Trafficking,2930
+Chennai,2002,Drug Trafficking,3154
+Chennai,2003,Drug Trafficking,3360
+Chennai,2004,Drug Trafficking,3218
+Chennai,2005,Drug Trafficking,3320
+Chennai,2006,Drug Trafficking,3512
+Chennai,2007,Drug Trafficking,3675
+Chennai,2008,Drug Trafficking,3575
+Chennai,2009,Drug Trafficking,3573
+Chennai,2010,Drug Trafficking,3540
+Chennai,2011,Drug Trafficking,3559
+Chennai,2012,Drug Trafficking,3514
+Chennai,2013,Drug Trafficking,3773
+Chennai,2014,Drug Trafficking,3689
+Chennai,2015,Drug Trafficking,3894
+Chennai,2016,Drug Trafficking,3945
+Chennai,2017,Drug Trafficking,3859
+Chennai,2018,Drug Trafficking,4015
+Chennai,2019,Drug Trafficking,4086
+Chennai,2020,Drug Trafficking,4370
+Chennai,2021,Drug Trafficking,4197
+Chennai,2022,Drug Trafficking,4304
+Chennai,2023,Drug Trafficking,4557
+Chennai,2024,Drug Trafficking,4484
+Chennai,2025,Drug Trafficking,4494
+Bangalore,2000,Murder,2928
+Bangalore,2001,Murder,2788
+Bangalore,2002,Murder,2765
+Bangalore,2003,Murder,2702
+Bangalore,2004,Murder,2802
+Bangalore,2005,Murder,2748
+Bangalore,2006,Murder,2619
+Bangalore,2007,Murder,2661
+Bangalore,2008,Murder,2537
+Bangalore,2009,Murder,2563
+Bangalore,2010,Murder,2474
+Bangalore,2011,Murder,2567
+Bangalore,2012,Murder,2591
+Bangalore,2013,Murder,2478
+Bangalore,2014,Murder,2712
+Bangalore,2015,Murder,2747
+Bangalore,2016,Murder,3018
+Bangalore,2017,Murder,3116
+Bangalore,2018,Murder,3289
+Bangalore,2019,Murder,3365
+Bangalore,2020,Murder,3456
+Bangalore,2021,Murder,3330
+Bangalore,2022,Murder,3285
+Bangalore,2023,Murder,3325
+Bangalore,2024,Murder,3340
+Bangalore,2025,Murder,3298
+Bangalore,2000,Theft,2516
+Bangalore,2001,Theft,2401
+Bangalore,2002,Theft,2347
+Bangalore,2003,Theft,2269
+Bangalore,2004,Theft,2419
+Bangalore,2005,Theft,2388
+Bangalore,2006,Theft,2437
+Bangalore,2007,Theft,2396
+Bangalore,2008,Theft,2449
+Bangalore,2009,Theft,2378
+Bangalore,2010,Theft,2329
+Bangalore,2011,Theft,2295
+Bangalore,2012,Theft,2388
+Bangalore,2013,Theft,2440
+Bangalore,2014,Theft,2525
+Bangalore,2015,Theft,2458
+Bangalore,2016,Theft,2387
+Bangalore,2017,Theft,2469
+Bangalore,2018,Theft,2360
+Bangalore,2019,Theft,2457
+Bangalore,2020,Theft,2525
+Bangalore,2021,Theft,2431
+Bangalore,2022,Theft,2595
+Bangalore,2023,Theft,2556
+Bangalore,2024,Theft,2468
+Bangalore,2025,Theft,2427
+Bangalore,2000,Robbery,3006
+Bangalore,2001,Robbery,3025
+Bangalore,2002,Robbery,3271
+Bangalore,2003,Robbery,3326
+Bangalore,2004,Robbery,3386
+Bangalore,2005,Robbery,3418
+Bangalore,2006,Robbery,3405
+Bangalore,2007,Robbery,3551
+Bangalore,2008,Robbery,3589
+Bangalore,2009,Robbery,3687
+Bangalore,2010,Robbery,3749
+Bangalore,2011,Robbery,3680
+Bangalore,2012,Robbery,3669
+Bangalore,2013,Robbery,3783
+Bangalore,2014,Robbery,3859
+Bangalore,2015,Robbery,3793
+Bangalore,2016,Robbery,3923
+Bangalore,2017,Robbery,4140
+Bangalore,2018,Robbery,4050
+Bangalore,2019,Robbery,3990
+Bangalore,2020,Robbery,3973
+Bangalore,2021,Robbery,3970
+Bangalore,2022,Robbery,4363
+Bangalore,2023,Robbery,4723
+Bangalore,2024,Robbery,5002
+Bangalore,2025,Robbery,4944
+Bangalore,2000,Assault,2769
+Bangalore,2001,Assault,2656
+Bangalore,2002,Assault,2526
+Bangalore,2003,Assault,2600
+Bangalore,2004,Assault,2855
+Bangalore,2005,Assault,2963
+Bangalore,2006,Assault,2946
+Bangalore,2007,Assault,2974
+Bangalore,2008,Assault,3106
+Bangalore,2009,Assault,3312
+Bangalore,2010,Assault,3507
+Bangalore,2011,Assault,3433
+Bangalore,2012,Assault,3286
+Bangalore,2013,Assault,3490
+Bangalore,2014,Assault,3498
+Bangalore,2015,Assault,3419
+Bangalore,2016,Assault,3749
+Bangalore,2017,Assault,3863
+Bangalore,2018,Assault,3965
+Bangalore,2019,Assault,4359
+Bangalore,2020,Assault,4155
+Bangalore,2021,Assault,4018
+Bangalore,2022,Assault,4339
+Bangalore,2023,Assault,4196
+Bangalore,2024,Assault,3999
+Bangalore,2025,Assault,4292
+Bangalore,2000,Kidnapping,2174
+Bangalore,2001,Kidnapping,2223
+Bangalore,2002,Kidnapping,2197
+Bangalore,2003,Kidnapping,2380
+Bangalore,2004,Kidnapping,2481
+Bangalore,2005,Kidnapping,2395
+Bangalore,2006,Kidnapping,2522
+Bangalore,2007,Kidnapping,2545
+Bangalore,2008,Kidnapping,2795
+Bangalore,2009,Kidnapping,2741
+Bangalore,2010,Kidnapping,2714
+Bangalore,2011,Kidnapping,2597
+Bangalore,2012,Kidnapping,2698
+Bangalore,2013,Kidnapping,2710
+Bangalore,2014,Kidnapping,2721
+Bangalore,2015,Kidnapping,2798
+Bangalore,2016,Kidnapping,2892
+Bangalore,2017,Kidnapping,3056
+Bangalore,2018,Kidnapping,3054
+Bangalore,2019,Kidnapping,2944
+Bangalore,2020,Kidnapping,3063
+Bangalore,2021,Kidnapping,3214
+Bangalore,2022,Kidnapping,3476
+Bangalore,2023,Kidnapping,3753
+Bangalore,2024,Kidnapping,3829
+Bangalore,2025,Kidnapping,4135
+Bangalore,2000,Burglary,3998
+Bangalore,2001,Burglary,4248
+Bangalore,2002,Burglary,4310
+Bangalore,2003,Burglary,4704
+Bangalore,2004,Burglary,4591
+Bangalore,2005,Burglary,4925
+Bangalore,2006,Burglary,5139
+Bangalore,2007,Burglary,5228
+Bangalore,2008,Burglary,5451
+Bangalore,2009,Burglary,5466
+Bangalore,2010,Burglary,5246
+Bangalore,2011,Burglary,5611
+Bangalore,2012,Burglary,5659
+Bangalore,2013,Burglary,5473
+Bangalore,2014,Burglary,5718
+Bangalore,2015,Burglary,5733
+Bangalore,2016,Burglary,6028
+Bangalore,2017,Burglary,6540
+Bangalore,2018,Burglary,7053
+Bangalore,2019,Burglary,7495
+Bangalore,2020,Burglary,7491
+Bangalore,2021,Burglary,7696
+Bangalore,2022,Burglary,7960
+Bangalore,2023,Burglary,8752
+Bangalore,2024,Burglary,9009
+Bangalore,2025,Burglary,9072
+Bangalore,2000,Cyber Crime,3810
+Bangalore,2001,Cyber Crime,3938
+Bangalore,2002,Cyber Crime,4324
+Bangalore,2003,Cyber Crime,4503
+Bangalore,2004,Cyber Crime,4938
+Bangalore,2005,Cyber Crime,4804
+Bangalore,2006,Cyber Crime,5038
+Bangalore,2007,Cyber Crime,4847
+Bangalore,2008,Cyber Crime,4812
+Bangalore,2009,Cyber Crime,5127
+Bangalore,2010,Cyber Crime,5264
+Bangalore,2011,Cyber Crime,5362
+Bangalore,2012,Cyber Crime,5588
+Bangalore,2013,Cyber Crime,5344
+Bangalore,2014,Cyber Crime,5747
+Bangalore,2015,Cyber Crime,5903
+Bangalore,2016,Cyber Crime,6252
+Bangalore,2017,Cyber Crime,5997
+Bangalore,2018,Cyber Crime,6455
+Bangalore,2019,Cyber Crime,6508
+Bangalore,2020,Cyber Crime,6209
+Bangalore,2021,Cyber Crime,6797
+Bangalore,2022,Cyber Crime,6769
+Bangalore,2023,Cyber Crime,6596
+Bangalore,2024,Cyber Crime,6430
+Bangalore,2025,Cyber Crime,6439
+Bangalore,2000,Domestic Violence,2024
+Bangalore,2001,Domestic Violence,2220
+Bangalore,2002,Domestic Violence,2342
+Bangalore,2003,Domestic Violence,2320
+Bangalore,2004,Domestic Violence,2340
+Bangalore,2005,Domestic Violence,2427
+Bangalore,2006,Domestic Violence,2353
+Bangalore,2007,Domestic Violence,2466
+Bangalore,2008,Domestic Violence,2426
+Bangalore,2009,Domestic Violence,2460
+Bangalore,2010,Domestic Violence,2368
+Bangalore,2011,Domestic Violence,2255
+Bangalore,2012,Domestic Violence,2459
+Bangalore,2013,Domestic Violence,2392
+Bangalore,2014,Domestic Violence,2502
+Bangalore,2015,Domestic Violence,2598
+Bangalore,2016,Domestic Violence,2820
+Bangalore,2017,Domestic Violence,3033
+Bangalore,2018,Domestic Violence,3292
+Bangalore,2019,Domestic Violence,3396
+Bangalore,2020,Domestic Violence,3703
+Bangalore,2021,Domestic Violence,3690
+Bangalore,2022,Domestic Violence,3652
+Bangalore,2023,Domestic Violence,3499
+Bangalore,2024,Domestic Violence,3481
+Bangalore,2025,Domestic Violence,3526
+Bangalore,2000,Fraud,4229
+Bangalore,2001,Fraud,4357
+Bangalore,2002,Fraud,4263
+Bangalore,2003,Fraud,4146
+Bangalore,2004,Fraud,4364
+Bangalore,2005,Fraud,4279
+Bangalore,2006,Fraud,4589
+Bangalore,2007,Fraud,4862
+Bangalore,2008,Fraud,5198
+Bangalore,2009,Fraud,5192
+Bangalore,2010,Fraud,5389
+Bangalore,2011,Fraud,5653
+Bangalore,2012,Fraud,5960
+Bangalore,2013,Fraud,5904
+Bangalore,2014,Fraud,5969
+Bangalore,2015,Fraud,6231
+Bangalore,2016,Fraud,6779
+Bangalore,2017,Fraud,7163
+Bangalore,2018,Fraud,6883
+Bangalore,2019,Fraud,7532
+Bangalore,2020,Fraud,7389
+Bangalore,2021,Fraud,7454
+Bangalore,2022,Fraud,8156
+Bangalore,2023,Fraud,8749
+Bangalore,2024,Fraud,8690
+Bangalore,2025,Fraud,9359
+Bangalore,2000,Drug Trafficking,1832
+Bangalore,2001,Drug Trafficking,1913
+Bangalore,2002,Drug Trafficking,1896
+Bangalore,2003,Drug Trafficking,1957
+Bangalore,2004,Drug Trafficking,2003
+Bangalore,2005,Drug Trafficking,2092
+Bangalore,2006,Drug Trafficking,2219
+Bangalore,2007,Drug Trafficking,2348
+Bangalore,2008,Drug Trafficking,2327
+Bangalore,2009,Drug Trafficking,2503
+Bangalore,2010,Drug Trafficking,2727
+Bangalore,2011,Drug Trafficking,2814
+Bangalore,2012,Drug Trafficking,2701
+Bangalore,2013,Drug Trafficking,2657
+Bangalore,2014,Drug Trafficking,2920
+Bangalore,2015,Drug Trafficking,2824
+Bangalore,2016,Drug Trafficking,2979
+Bangalore,2017,Drug Trafficking,2956
+Bangalore,2018,Drug Trafficking,2910
+Bangalore,2019,Drug Trafficking,2811
+Bangalore,2020,Drug Trafficking,2989
+Bangalore,2021,Drug Trafficking,3058
+Bangalore,2022,Drug Trafficking,3035
+Bangalore,2023,Drug Trafficking,3272
+Bangalore,2024,Drug Trafficking,3334
+Bangalore,2025,Drug Trafficking,3566
+Mumbai,2000,Murder,3731
+Mumbai,2001,Murder,3800
+Mumbai,2002,Murder,4052
+Mumbai,2003,Murder,4251
+Mumbai,2004,Murder,4058
+Mumbai,2005,Murder,4136
+Mumbai,2006,Murder,4257
+Mumbai,2007,Murder,4562
+Mumbai,2008,Murder,4615
+Mumbai,2009,Murder,4696
+Mumbai,2010,Murder,4731
+Mumbai,2011,Murder,5146
+Mumbai,2012,Murder,5612
+Mumbai,2013,Murder,5924
+Mumbai,2014,Murder,5979
+Mumbai,2015,Murder,6378
+Mumbai,2016,Murder,6076
+Mumbai,2017,Murder,6366
+Mumbai,2018,Murder,6251
+Mumbai,2019,Murder,6360
+Mumbai,2020,Murder,6222
+Mumbai,2021,Murder,6429
+Mumbai,2022,Murder,6178
+Mumbai,2023,Murder,6189
+Mumbai,2024,Murder,6300
+Mumbai,2025,Murder,6545
+Mumbai,2000,Theft,2535
+Mumbai,2001,Theft,2535
+Mumbai,2002,Theft,2781
+Mumbai,2003,Theft,2898
+Mumbai,2004,Theft,2792
+Mumbai,2005,Theft,2912
+Mumbai,2006,Theft,2857
+Mumbai,2007,Theft,3095
+Mumbai,2008,Theft,3374
+Mumbai,2009,Theft,3574
+Mumbai,2010,Theft,3740
+Mumbai,2011,Theft,4091
+Mumbai,2012,Theft,3949
+Mumbai,2013,Theft,4023
+Mumbai,2014,Theft,4083
+Mumbai,2015,Theft,4426
+Mumbai,2016,Theft,4242
+Mumbai,2017,Theft,4415
+Mumbai,2018,Theft,4844
+Mumbai,2019,Theft,5082
+Mumbai,2020,Theft,4928
+Mumbai,2021,Theft,4968
+Mumbai,2022,Theft,4780
+Mumbai,2023,Theft,5132
+Mumbai,2024,Theft,5063
+Mumbai,2025,Theft,5389
+Mumbai,2000,Robbery,139
+Mumbai,2001,Robbery,142
+Mumbai,2002,Robbery,146
+Mumbai,2003,Robbery,145
+Mumbai,2004,Robbery,155
+Mumbai,2005,Robbery,160
+Mumbai,2006,Robbery,172
+Mumbai,2007,Robbery,182
+Mumbai,2008,Robbery,192
+Mumbai,2009,Robbery,195
+Mumbai,2010,Robbery,214
+Mumbai,2011,Robbery,217
+Mumbai,2012,Robbery,217
+Mumbai,2013,Robbery,238
+Mumbai,2014,Robbery,250
+Mumbai,2015,Robbery,258
+Mumbai,2016,Robbery,257
+Mumbai,2017,Robbery,277
+Mumbai,2018,Robbery,270
+Mumbai,2019,Robbery,273
+Mumbai,2020,Robbery,281
+Mumbai,2021,Robbery,303
+Mumbai,2022,Robbery,303
+Mumbai,2023,Robbery,320
+Mumbai,2024,Robbery,326
+Mumbai,2025,Robbery,347
+Mumbai,2000,Assault,649
+Mumbai,2001,Assault,645
+Mumbai,2002,Assault,646
+Mumbai,2003,Assault,628
+Mumbai,2004,Assault,612
+Mumbai,2005,Assault,626
+Mumbai,2006,Assault,655
+Mumbai,2007,Assault,639
+Mumbai,2008,Assault,615
+Mumbai,2009,Assault,637
+Mumbai,2010,Assault,660
+Mumbai,2011,Assault,650
+Mumbai,2012,Assault,691
+Mumbai,2013,Assault,689
+Mumbai,2014,Assault,740
+Mumbai,2015,Assault,782
+Mumbai,2016,Assault,854
+Mumbai,2017,Assault,908
+Mumbai,2018,Assault,903
+Mumbai,2019,Assault,974
+Mumbai,2020,Assault,955
+Mumbai,2021,Assault,999
+Mumbai,2022,Assault,1071
+Mumbai,2023,Assault,1117
+Mumbai,2024,Assault,1189
+Mumbai,2025,Assault,1287
+Mumbai,2000,Kidnapping,3441
+Mumbai,2001,Kidnapping,3538
+Mumbai,2002,Kidnapping,3643
+Mumbai,2003,Kidnapping,3923
+Mumbai,2004,Kidnapping,4196
+Mumbai,2005,Kidnapping,4491
+Mumbai,2006,Kidnapping,4852
+Mumbai,2007,Kidnapping,4886
+Mumbai,2008,Kidnapping,5209
+Mumbai,2009,Kidnapping,5224
+Mumbai,2010,Kidnapping,5328
+Mumbai,2011,Kidnapping,5551
+Mumbai,2012,Kidnapping,5785
+Mumbai,2013,Kidnapping,5553
+Mumbai,2014,Kidnapping,5680
+Mumbai,2015,Kidnapping,5774
+Mumbai,2016,Kidnapping,5914
+Mumbai,2017,Kidnapping,6259
+Mumbai,2018,Kidnapping,6592
+Mumbai,2019,Kidnapping,6824
+Mumbai,2020,Kidnapping,7215
+Mumbai,2021,Kidnapping,7879
+Mumbai,2022,Kidnapping,8443
+Mumbai,2023,Kidnapping,9218
+Mumbai,2024,Kidnapping,9485
+Mumbai,2025,Kidnapping,10366
+Mumbai,2000,Burglary,2675
+Mumbai,2001,Burglary,2628
+Mumbai,2002,Burglary,2748
+Mumbai,2003,Burglary,2849
+Mumbai,2004,Burglary,2733
+Mumbai,2005,Burglary,2682
+Mumbai,2006,Burglary,2877
+Mumbai,2007,Burglary,2942
+Mumbai,2008,Burglary,3170
+Mumbai,2009,Burglary,3108
+Mumbai,2010,Burglary,2961
+Mumbai,2011,Burglary,3175
+Mumbai,2012,Burglary,3241
+Mumbai,2013,Burglary,3251
+Mumbai,2014,Burglary,3243
+Mumbai,2015,Burglary,3390
+Mumbai,2016,Burglary,3484
+Mumbai,2017,Burglary,3482
+Mumbai,2018,Burglary,3621
+Mumbai,2019,Burglary,3881
+Mumbai,2020,Burglary,4113
+Mumbai,2021,Burglary,4210
+Mumbai,2022,Burglary,4136
+Mumbai,2023,Burglary,4217
+Mumbai,2024,Burglary,4377
+Mumbai,2025,Burglary,4421
+Mumbai,2000,Cyber Crime,2185
+Mumbai,2001,Cyber Crime,2378
+Mumbai,2002,Cyber Crime,2424
+Mumbai,2003,Cyber Crime,2423
+Mumbai,2004,Cyber Crime,2362
+Mumbai,2005,Cyber Crime,2514
+Mumbai,2006,Cyber Crime,2627
+Mumbai,2007,Cyber Crime,2544
+Mumbai,2008,Cyber Crime,2771
+Mumbai,2009,Cyber Crime,2862
+Mumbai,2010,Cyber Crime,2982
+Mumbai,2011,Cyber Crime,3008
+Mumbai,2012,Cyber Crime,3139
+Mumbai,2013,Cyber Crime,3450
+Mumbai,2014,Cyber Crime,3394
+Mumbai,2015,Cyber Crime,3689
+Mumbai,2016,Cyber Crime,3607
+Mumbai,2017,Cyber Crime,3467
+Mumbai,2018,Cyber Crime,3811
+Mumbai,2019,Cyber Crime,3763
+Mumbai,2020,Cyber Crime,4105
+Mumbai,2021,Cyber Crime,4391
+Mumbai,2022,Cyber Crime,4796
+Mumbai,2023,Cyber Crime,5209
+Mumbai,2024,Cyber Crime,5389
+Mumbai,2025,Cyber Crime,5337
+Mumbai,2000,Domestic Violence,592
+Mumbai,2001,Domestic Violence,646
+Mumbai,2002,Domestic Violence,615
+Mumbai,2003,Domestic Violence,624
+Mumbai,2004,Domestic Violence,616
+Mumbai,2005,Domestic Violence,622
+Mumbai,2006,Domestic Violence,619
+Mumbai,2007,Domestic Violence,669
+Mumbai,2008,Domestic Violence,723
+Mumbai,2009,Domestic Violence,707
+Mumbai,2010,Domestic Violence,712
+Mumbai,2011,Domestic Violence,717
+Mumbai,2012,Domestic Violence,753
+Mumbai,2013,Domestic Violence,785
+Mumbai,2014,Domestic Violence,763
+Mumbai,2015,Domestic Violence,762
+Mumbai,2016,Domestic Violence,776
+Mumbai,2017,Domestic Violence,837
+Mumbai,2018,Domestic Violence,854
+Mumbai,2019,Domestic Violence,883
+Mumbai,2020,Domestic Violence,932
+Mumbai,2021,Domestic Violence,996
+Mumbai,2022,Domestic Violence,986
+Mumbai,2023,Domestic Violence,961
+Mumbai,2024,Domestic Violence,969
+Mumbai,2025,Domestic Violence,1064
+Mumbai,2000,Fraud,2441
+Mumbai,2001,Fraud,2485
+Mumbai,2002,Fraud,2723
+Mumbai,2003,Fraud,2712
+Mumbai,2004,Fraud,2925
+Mumbai,2005,Fraud,2915
+Mumbai,2006,Fraud,2943
+Mumbai,2007,Fraud,2934
+Mumbai,2008,Fraud,2880
+Mumbai,2009,Fraud,2744
+Mumbai,2010,Fraud,2692
+Mumbai,2011,Fraud,2575
+Mumbai,2012,Fraud,2447
+Mumbai,2013,Fraud,2679
+Mumbai,2014,Fraud,2792
+Mumbai,2015,Fraud,2708
+Mumbai,2016,Fraud,2816
+Mumbai,2017,Fraud,2846
+Mumbai,2018,Fraud,3022
+Mumbai,2019,Fraud,2928
+Mumbai,2020,Fraud,3024
+Mumbai,2021,Fraud,3271
+Mumbai,2022,Fraud,3405
+Mumbai,2023,Fraud,3433
+Mumbai,2024,Fraud,3688
+Mumbai,2025,Fraud,4044
+Mumbai,2000,Drug Trafficking,1561
+Mumbai,2001,Drug Trafficking,1625
+Mumbai,2002,Drug Trafficking,1647
+Mumbai,2003,Drug Trafficking,1787
+Mumbai,2004,Drug Trafficking,1755
+Mumbai,2005,Drug Trafficking,1749
+Mumbai,2006,Drug Trafficking,1887
+Mumbai,2007,Drug Trafficking,1856
+Mumbai,2008,Drug Trafficking,1832
+Mumbai,2009,Drug Trafficking,1937
+Mumbai,2010,Drug Trafficking,1988
+Mumbai,2011,Drug Trafficking,2144
+Mumbai,2012,Drug Trafficking,2165
+Mumbai,2013,Drug Trafficking,2314
+Mumbai,2014,Drug Trafficking,2445
+Mumbai,2015,Drug Trafficking,2526
+Mumbai,2016,Drug Trafficking,2447
+Mumbai,2017,Drug Trafficking,2326
+Mumbai,2018,Drug Trafficking,2512
+Mumbai,2019,Drug Trafficking,2667
+Mumbai,2020,Drug Trafficking,2804
+Mumbai,2021,Drug Trafficking,3058
+Mumbai,2022,Drug Trafficking,2972
+Mumbai,2023,Drug Trafficking,3081
+Mumbai,2024,Drug Trafficking,3264
+Mumbai,2025,Drug Trafficking,3137
+Delhi,2000,Murder,470
+Delhi,2001,Murder,451
+Delhi,2002,Murder,453
+Delhi,2003,Murder,497
+Delhi,2004,Murder,541
+Delhi,2005,Murder,532
+Delhi,2006,Murder,580
+Delhi,2007,Murder,592
+Delhi,2008,Murder,647
+Delhi,2009,Murder,668
+Delhi,2010,Murder,709
+Delhi,2011,Murder,694
+Delhi,2012,Murder,663
+Delhi,2013,Murder,690
+Delhi,2014,Murder,701
+Delhi,2015,Murder,754
+Delhi,2016,Murder,757
+Delhi,2017,Murder,824
+Delhi,2018,Murder,862
+Delhi,2019,Murder,819
+Delhi,2020,Murder,815
+Delhi,2021,Murder,884
+Delhi,2022,Murder,888
+Delhi,2023,Murder,868
+Delhi,2024,Murder,906
+Delhi,2025,Murder,877
+Delhi,2000,Theft,4022
+Delhi,2001,Theft,4106
+Delhi,2002,Theft,4149
+Delhi,2003,Theft,4289
+Delhi,2004,Theft,4484
+Delhi,2005,Theft,4855
+Delhi,2006,Theft,5028
+Delhi,2007,Theft,4805
+Delhi,2008,Theft,4666
+Delhi,2009,Theft,4566
+Delhi,2010,Theft,4757
+Delhi,2011,Theft,4807
+Delhi,2012,Theft,4690
+Delhi,2013,Theft,4905
+Delhi,2014,Theft,5122
+Delhi,2015,Theft,5195
+Delhi,2016,Theft,5500
+Delhi,2017,Theft,5807
+Delhi,2018,Theft,5556
+Delhi,2019,Theft,5904
+Delhi,2020,Theft,6432
+Delhi,2021,Theft,6198
+Delhi,2022,Theft,6633
+Delhi,2023,Theft,6996
+Delhi,2024,Theft,6916
+Delhi,2025,Theft,7083
+Delhi,2000,Robbery,3980
+Delhi,2001,Robbery,4038
+Delhi,2002,Robbery,4323
+Delhi,2003,Robbery,4529
+Delhi,2004,Robbery,4975
+Delhi,2005,Robbery,5094
+Delhi,2006,Robbery,5191
+Delhi,2007,Robbery,5626
+Delhi,2008,Robbery,6059
+Delhi,2009,Robbery,5792
+Delhi,2010,Robbery,6193
+Delhi,2011,Robbery,6290
+Delhi,2012,Robbery,6675
+Delhi,2013,Robbery,6468
+Delhi,2014,Robbery,7012
+Delhi,2015,Robbery,7504
+Delhi,2016,Robbery,7807
+Delhi,2017,Robbery,8317
+Delhi,2018,Robbery,7947
+Delhi,2019,Robbery,8629
+Delhi,2020,Robbery,8310
+Delhi,2021,Robbery,8484
+Delhi,2022,Robbery,9242
+Delhi,2023,Robbery,9658
+Delhi,2024,Robbery,10501
+Delhi,2025,Robbery,10177
+Delhi,2000,Assault,573
+Delhi,2001,Assault,609
+Delhi,2002,Assault,645
+Delhi,2003,Assault,653
+Delhi,2004,Assault,682
+Delhi,2005,Assault,708
+Delhi,2006,Assault,717
+Delhi,2007,Assault,722
+Delhi,2008,Assault,718
+Delhi,2009,Assault,704
+Delhi,2010,Assault,704
+Delhi,2011,Assault,693
+Delhi,2012,Assault,714
+Delhi,2013,Assault,743
+Delhi,2014,Assault,790
+Delhi,2015,Assault,789
+Delhi,2016,Assault,813
+Delhi,2017,Assault,872
+Delhi,2018,Assault,872
+Delhi,2019,Assault,842
+Delhi,2020,Assault,906
+Delhi,2021,Assault,936
+Delhi,2022,Assault,979
+Delhi,2023,Assault,1061
+Delhi,2024,Assault,1026
+Delhi,2025,Assault,1079
+Delhi,2000,Kidnapping,3957
+Delhi,2001,Kidnapping,3808
+Delhi,2002,Kidnapping,4157
+Delhi,2003,Kidnapping,4041
+Delhi,2004,Kidnapping,3842
+Delhi,2005,Kidnapping,3954
+Delhi,2006,Kidnapping,4038
+Delhi,2007,Kidnapping,4327
+Delhi,2008,Kidnapping,4611
+Delhi,2009,Kidnapping,4425
+Delhi,2010,Kidnapping,4373
+Delhi,2011,Kidnapping,4316
+Delhi,2012,Kidnapping,4116
+Delhi,2013,Kidnapping,4281
+Delhi,2014,Kidnapping,4373
+Delhi,2015,Kidnapping,4167
+Delhi,2016,Kidnapping,4057
+Delhi,2017,Kidnapping,4167
+Delhi,2018,Kidnapping,4242
+Delhi,2019,Kidnapping,4470
+Delhi,2020,Kidnapping,4396
+Delhi,2021,Kidnapping,4437
+Delhi,2022,Kidnapping,4241
+Delhi,2023,Kidnapping,4271
+Delhi,2024,Kidnapping,4288
+Delhi,2025,Kidnapping,4395
+Delhi,2000,Burglary,863
+Delhi,2001,Burglary,904
+Delhi,2002,Burglary,901
+Delhi,2003,Burglary,857
+Delhi,2004,Burglary,883
+Delhi,2005,Burglary,901
+Delhi,2006,Burglary,871
+Delhi,2007,Burglary,904
+Delhi,2008,Burglary,923
+Delhi,2009,Burglary,997
+Delhi,2010,Burglary,1064
+Delhi,2011,Burglary,1144
+Delhi,2012,Burglary,1146
+Delhi,2013,Burglary,1148
+Delhi,2014,Burglary,1163
+Delhi,2015,Burglary,1255
+Delhi,2016,Burglary,1343
+Delhi,2017,Burglary,1374
+Delhi,2018,Burglary,1387
+Delhi,2019,Burglary,1469
+Delhi,2020,Burglary,1510
+Delhi,2021,Burglary,1473
+Delhi,2022,Burglary,1453
+Delhi,2023,Burglary,1508
+Delhi,2024,Burglary,1564
+Delhi,2025,Burglary,1671
+Delhi,2000,Cyber Crime,2933
+Delhi,2001,Cyber Crime,3061
+Delhi,2002,Cyber Crime,3070
+Delhi,2003,Cyber Crime,2924
+Delhi,2004,Cyber Crime,3059
+Delhi,2005,Cyber Crime,2932
+Delhi,2006,Cyber Crime,3190
+Delhi,2007,Cyber Crime,3390
+Delhi,2008,Cyber Crime,3361
+Delhi,2009,Cyber Crime,3328
+Delhi,2010,Cyber Crime,3536
+Delhi,2011,Cyber Crime,3505
+Delhi,2012,Cyber Crime,3391
+Delhi,2013,Cyber Crime,3460
+Delhi,2014,Cyber Crime,3557
+Delhi,2015,Cyber Crime,3680
+Delhi,2016,Cyber Crime,3502
+Delhi,2017,Cyber Crime,3585
+Delhi,2018,Cyber Crime,3459
+Delhi,2019,Cyber Crime,3575
+Delhi,2020,Cyber Crime,3587
+Delhi,2021,Cyber Crime,3573
+Delhi,2022,Cyber Crime,3411
+Delhi,2023,Cyber Crime,3711
+Delhi,2024,Cyber Crime,4036
+Delhi,2025,Cyber Crime,4358
+Delhi,2000,Domestic Violence,1679
+Delhi,2001,Domestic Violence,1819
+Delhi,2002,Domestic Violence,1893
+Delhi,2003,Domestic Violence,1934
+Delhi,2004,Domestic Violence,1918
+Delhi,2005,Domestic Violence,1838
+Delhi,2006,Domestic Violence,1778
+Delhi,2007,Domestic Violence,1766
+Delhi,2008,Domestic Violence,1684
+Delhi,2009,Domestic Violence,1841
+Delhi,2010,Domestic Violence,1903
+Delhi,2011,Domestic Violence,1827
+Delhi,2012,Domestic Violence,1878
+Delhi,2013,Domestic Violence,1951
+Delhi,2014,Domestic Violence,1943
+Delhi,2015,Domestic Violence,1904
+Delhi,2016,Domestic Violence,1992
+Delhi,2017,Domestic Violence,2120
+Delhi,2018,Domestic Violence,2050
+Delhi,2019,Domestic Violence,2087
+Delhi,2020,Domestic Violence,2079
+Delhi,2021,Domestic Violence,2173
+Delhi,2022,Domestic Violence,2132
+Delhi,2023,Domestic Violence,2037
+Delhi,2024,Domestic Violence,2072
+Delhi,2025,Domestic Violence,2068
+Delhi,2000,Fraud,4220
+Delhi,2001,Fraud,4479
+Delhi,2002,Fraud,4459
+Delhi,2003,Fraud,4403
+Delhi,2004,Fraud,4232
+Delhi,2005,Fraud,4453
+Delhi,2006,Fraud,4713
+Delhi,2007,Fraud,4509
+Delhi,2008,Fraud,4756
+Delhi,2009,Fraud,4851
+Delhi,2010,Fraud,5137
+Delhi,2011,Fraud,5501
+Delhi,2012,Fraud,6023
+Delhi,2013,Fraud,6035
+Delhi,2014,Fraud,6624
+Delhi,2015,Fraud,7271
+Delhi,2016,Fraud,7035
+Delhi,2017,Fraud,7701
+Delhi,2018,Fraud,8094
+Delhi,2019,Fraud,7701
+Delhi,2020,Fraud,8297
+Delhi,2021,Fraud,8504
+Delhi,2022,Fraud,9201
+Delhi,2023,Fraud,8765
+Delhi,2024,Fraud,8858
+Delhi,2025,Fraud,9263
+Delhi,2000,Drug Trafficking,766
+Delhi,2001,Drug Trafficking,743
+Delhi,2002,Drug Trafficking,746
+Delhi,2003,Drug Trafficking,720
+Delhi,2004,Drug Trafficking,723
+Delhi,2005,Drug Trafficking,750
+Delhi,2006,Drug Trafficking,767
+Delhi,2007,Drug Trafficking,740
+Delhi,2008,Drug Trafficking,811
+Delhi,2009,Drug Trafficking,804
+Delhi,2010,Drug Trafficking,779
+Delhi,2011,Drug Trafficking,748
+Delhi,2012,Drug Trafficking,736
+Delhi,2013,Drug Trafficking,717
+Delhi,2014,Drug Trafficking,781
+Delhi,2015,Drug Trafficking,830
+Delhi,2016,Drug Trafficking,895
+Delhi,2017,Drug Trafficking,904
+Delhi,2018,Drug Trafficking,867
+Delhi,2019,Drug Trafficking,856
+Delhi,2020,Drug Trafficking,819
+Delhi,2021,Drug Trafficking,793
+Delhi,2022,Drug Trafficking,854
+Delhi,2023,Drug Trafficking,890
+Delhi,2024,Drug Trafficking,895
+Delhi,2025,Drug Trafficking,875
+Hyderabad,2000,Murder,311
+Hyderabad,2001,Murder,315
+Hyderabad,2002,Murder,300
+Hyderabad,2003,Murder,318
+Hyderabad,2004,Murder,337
+Hyderabad,2005,Murder,359
+Hyderabad,2006,Murder,383
+Hyderabad,2007,Murder,418
+Hyderabad,2008,Murder,447
+Hyderabad,2009,Murder,438
+Hyderabad,2010,Murder,450
+Hyderabad,2011,Murder,464
+Hyderabad,2012,Murder,502
+Hyderabad,2013,Murder,536
+Hyderabad,2014,Murder,578
+Hyderabad,2015,Murder,566
+Hyderabad,2016,Murder,614
+Hyderabad,2017,Murder,588
+Hyderabad,2018,Murder,589
+Hyderabad,2019,Murder,583
+Hyderabad,2020,Murder,584
+Hyderabad,2021,Murder,555
+Hyderabad,2022,Murder,566
+Hyderabad,2023,Murder,616
+Hyderabad,2024,Murder,605
+Hyderabad,2025,Murder,624
+Hyderabad,2000,Theft,4910
+Hyderabad,2001,Theft,4718
+Hyderabad,2002,Theft,5062
+Hyderabad,2003,Theft,4919
+Hyderabad,2004,Theft,5080
+Hyderabad,2005,Theft,4891
+Hyderabad,2006,Theft,5360
+Hyderabad,2007,Theft,5260
+Hyderabad,2008,Theft,5541
+Hyderabad,2009,Theft,5357
+Hyderabad,2010,Theft,5703
+Hyderabad,2011,Theft,5844
+Hyderabad,2012,Theft,5886
+Hyderabad,2013,Theft,5769
+Hyderabad,2014,Theft,6260
+Hyderabad,2015,Theft,6453
+Hyderabad,2016,Theft,6668
+Hyderabad,2017,Theft,6862
+Hyderabad,2018,Theft,6868
+Hyderabad,2019,Theft,6549
+Hyderabad,2020,Theft,6482
+Hyderabad,2021,Theft,6390
+Hyderabad,2022,Theft,6320
+Hyderabad,2023,Theft,6496
+Hyderabad,2024,Theft,6932
+Hyderabad,2025,Theft,7004
+Hyderabad,2000,Robbery,2890
+Hyderabad,2001,Robbery,2977
+Hyderabad,2002,Robbery,2925
+Hyderabad,2003,Robbery,3084
+Hyderabad,2004,Robbery,3159
+Hyderabad,2005,Robbery,3120
+Hyderabad,2006,Robbery,3383
+Hyderabad,2007,Robbery,3583
+Hyderabad,2008,Robbery,3418
+Hyderabad,2009,Robbery,3608
+Hyderabad,2010,Robbery,3540
+Hyderabad,2011,Robbery,3838
+Hyderabad,2012,Robbery,3693
+Hyderabad,2013,Robbery,4056
+Hyderabad,2014,Robbery,3859
+Hyderabad,2015,Robbery,4025
+Hyderabad,2016,Robbery,4103
+Hyderabad,2017,Robbery,4189
+Hyderabad,2018,Robbery,4607
+Hyderabad,2019,Robbery,4926
+Hyderabad,2020,Robbery,5352
+Hyderabad,2021,Robbery,5172
+Hyderabad,2022,Robbery,5410
+Hyderabad,2023,Robbery,5870
+Hyderabad,2024,Robbery,5721
+Hyderabad,2025,Robbery,5961
+Hyderabad,2000,Assault,4178
+Hyderabad,2001,Assault,4386
+Hyderabad,2002,Assault,4810
+Hyderabad,2003,Assault,5193
+Hyderabad,2004,Assault,5621
+Hyderabad,2005,Assault,6147
+Hyderabad,2006,Assault,6551
+Hyderabad,2007,Assault,6270
+Hyderabad,2008,Assault,6443
+Hyderabad,2009,Assault,7012
+Hyderabad,2010,Assault,6873
+Hyderabad,2011,Assault,6877
+Hyderabad,2012,Assault,6854
+Hyderabad,2013,Assault,6943
+Hyderabad,2014,Assault,6944
+Hyderabad,2015,Assault,7626
+Hyderabad,2016,Assault,8264
+Hyderabad,2017,Assault,8142
+Hyderabad,2018,Assault,8368
+Hyderabad,2019,Assault,8816
+Hyderabad,2020,Assault,9143
+Hyderabad,2021,Assault,9286
+Hyderabad,2022,Assault,9450
+Hyderabad,2023,Assault,9948
+Hyderabad,2024,Assault,10714
+Hyderabad,2025,Assault,10403
+Hyderabad,2000,Kidnapping,5163
+Hyderabad,2001,Kidnapping,5040
+Hyderabad,2002,Kidnapping,4903
+Hyderabad,2003,Kidnapping,4846
+Hyderabad,2004,Kidnapping,4837
+Hyderabad,2005,Kidnapping,5140
+Hyderabad,2006,Kidnapping,5533
+Hyderabad,2007,Kidnapping,5299
+Hyderabad,2008,Kidnapping,5361
+Hyderabad,2009,Kidnapping,5837
+Hyderabad,2010,Kidnapping,6380
+Hyderabad,2011,Kidnapping,6505
+Hyderabad,2012,Kidnapping,6319
+Hyderabad,2013,Kidnapping,6942
+Hyderabad,2014,Kidnapping,7497
+Hyderabad,2015,Kidnapping,7361
+Hyderabad,2016,Kidnapping,7841
+Hyderabad,2017,Kidnapping,7978
+Hyderabad,2018,Kidnapping,8530
+Hyderabad,2019,Kidnapping,8723
+Hyderabad,2020,Kidnapping,9029
+Hyderabad,2021,Kidnapping,9414
+Hyderabad,2022,Kidnapping,9028
+Hyderabad,2023,Kidnapping,9859
+Hyderabad,2024,Kidnapping,10273
+Hyderabad,2025,Kidnapping,10389
+Hyderabad,2000,Burglary,1658
+Hyderabad,2001,Burglary,1635
+Hyderabad,2002,Burglary,1770
+Hyderabad,2003,Burglary,1925
+Hyderabad,2004,Burglary,1976
+Hyderabad,2005,Burglary,2172
+Hyderabad,2006,Burglary,2267
+Hyderabad,2007,Burglary,2186
+Hyderabad,2008,Burglary,2132
+Hyderabad,2009,Burglary,2210
+Hyderabad,2010,Burglary,2247
+Hyderabad,2011,Burglary,2382
+Hyderabad,2012,Burglary,2555
+Hyderabad,2013,Burglary,2800
+Hyderabad,2014,Burglary,2800
+Hyderabad,2015,Burglary,2745
+Hyderabad,2016,Burglary,3013
+Hyderabad,2017,Burglary,3131
+Hyderabad,2018,Burglary,3403
+Hyderabad,2019,Burglary,3393
+Hyderabad,2020,Burglary,3730
+Hyderabad,2021,Burglary,3714
+Hyderabad,2022,Burglary,3892
+Hyderabad,2023,Burglary,3998
+Hyderabad,2024,Burglary,4013
+Hyderabad,2025,Burglary,3980
+Hyderabad,2000,Cyber Crime,3465
+Hyderabad,2001,Cyber Crime,3524
+Hyderabad,2002,Cyber Crime,3532
+Hyderabad,2003,Cyber Crime,3724
+Hyderabad,2004,Cyber Crime,3800
+Hyderabad,2005,Cyber Crime,3683
+Hyderabad,2006,Cyber Crime,3819
+Hyderabad,2007,Cyber Crime,3653
+Hyderabad,2008,Cyber Crime,3818
+Hyderabad,2009,Cyber Crime,3790
+Hyderabad,2010,Cyber Crime,4013
+Hyderabad,2011,Cyber Crime,4269
+Hyderabad,2012,Cyber Crime,4396
+Hyderabad,2013,Cyber Crime,4549
+Hyderabad,2014,Cyber Crime,4379
+Hyderabad,2015,Cyber Crime,4681
+Hyderabad,2016,Cyber Crime,4550
+Hyderabad,2017,Cyber Crime,4955
+Hyderabad,2018,Cyber Crime,4833
+Hyderabad,2019,Cyber Crime,5180
+Hyderabad,2020,Cyber Crime,5654
+Hyderabad,2021,Cyber Crime,5877
+Hyderabad,2022,Cyber Crime,5845
+Hyderabad,2023,Cyber Crime,6100
+Hyderabad,2024,Cyber Crime,6238
+Hyderabad,2025,Cyber Crime,5932
+Hyderabad,2000,Domestic Violence,2933
+Hyderabad,2001,Domestic Violence,2822
+Hyderabad,2002,Domestic Violence,2995
+Hyderabad,2003,Domestic Violence,3067
+Hyderabad,2004,Domestic Violence,3257
+Hyderabad,2005,Domestic Violence,3370
+Hyderabad,2006,Domestic Violence,3448
+Hyderabad,2007,Domestic Violence,3484
+Hyderabad,2008,Domestic Violence,3667
+Hyderabad,2009,Domestic Violence,3899
+Hyderabad,2010,Domestic Violence,4270
+Hyderabad,2011,Domestic Violence,4343
+Hyderabad,2012,Domestic Violence,4261
+Hyderabad,2013,Domestic Violence,4182
+Hyderabad,2014,Domestic Violence,4018
+Hyderabad,2015,Domestic Violence,4036
+Hyderabad,2016,Domestic Violence,4151
+Hyderabad,2017,Domestic Violence,4264
+Hyderabad,2018,Domestic Violence,4138
+Hyderabad,2019,Domestic Violence,4319
+Hyderabad,2020,Domestic Violence,4266
+Hyderabad,2021,Domestic Violence,4523
+Hyderabad,2022,Domestic Violence,4701
+Hyderabad,2023,Domestic Violence,4967
+Hyderabad,2024,Domestic Violence,5113
+Hyderabad,2025,Domestic Violence,5061
+Hyderabad,2000,Fraud,1236
+Hyderabad,2001,Fraud,1271
+Hyderabad,2002,Fraud,1247
+Hyderabad,2003,Fraud,1272
+Hyderabad,2004,Fraud,1278
+Hyderabad,2005,Fraud,1295
+Hyderabad,2006,Fraud,1367
+Hyderabad,2007,Fraud,1473
+Hyderabad,2008,Fraud,1480
+Hyderabad,2009,Fraud,1501
+Hyderabad,2010,Fraud,1538
+Hyderabad,2011,Fraud,1659
+Hyderabad,2012,Fraud,1797
+Hyderabad,2013,Fraud,1922
+Hyderabad,2014,Fraud,1953
+Hyderabad,2015,Fraud,2013
+Hyderabad,2016,Fraud,2211
+Hyderabad,2017,Fraud,2326
+Hyderabad,2018,Fraud,2300
+Hyderabad,2019,Fraud,2411
+Hyderabad,2020,Fraud,2621
+Hyderabad,2021,Fraud,2676
+Hyderabad,2022,Fraud,2543
+Hyderabad,2023,Fraud,2566
+Hyderabad,2024,Fraud,2464
+Hyderabad,2025,Fraud,2642
+Hyderabad,2000,Drug Trafficking,3210
+Hyderabad,2001,Drug Trafficking,3238
+Hyderabad,2002,Drug Trafficking,3464
+Hyderabad,2003,Drug Trafficking,3709
+Hyderabad,2004,Drug Trafficking,3944
+Hyderabad,2005,Drug Trafficking,3815
+Hyderabad,2006,Drug Trafficking,4003
+Hyderabad,2007,Drug Trafficking,4148
+Hyderabad,2008,Drug Trafficking,3991
+Hyderabad,2009,Drug Trafficking,4239
+Hyderabad,2010,Drug Trafficking,4375
+Hyderabad,2011,Drug Trafficking,4297
+Hyderabad,2012,Drug Trafficking,4526
+Hyderabad,2013,Drug Trafficking,4406
+Hyderabad,2014,Drug Trafficking,4437
+Hyderabad,2015,Drug Trafficking,4395
+Hyderabad,2016,Drug Trafficking,4544
+Hyderabad,2017,Drug Trafficking,4824
+Hyderabad,2018,Drug Trafficking,5070
+Hyderabad,2019,Drug Trafficking,5084
+Hyderabad,2020,Drug Trafficking,5363
+Hyderabad,2021,Drug Trafficking,5404
+Hyderabad,2022,Drug Trafficking,5701
+Hyderabad,2023,Drug Trafficking,5867
+Hyderabad,2024,Drug Trafficking,5990
+Hyderabad,2025,Drug Trafficking,6237
+Kolkata,2000,Murder,1981
+Kolkata,2001,Murder,2105
+Kolkata,2002,Murder,2298
+Kolkata,2003,Murder,2323
+Kolkata,2004,Murder,2426
+Kolkata,2005,Murder,2590
+Kolkata,2006,Murder,2795
+Kolkata,2007,Murder,2826
+Kolkata,2008,Murder,3002
+Kolkata,2009,Murder,2897
+Kolkata,2010,Murder,3069
+Kolkata,2011,Murder,3216
+Kolkata,2012,Murder,3105
+Kolkata,2013,Murder,3142
+Kolkata,2014,Murder,3357
+Kolkata,2015,Murder,3468
+Kolkata,2016,Murder,3628
+Kolkata,2017,Murder,3649
+Kolkata,2018,Murder,4001
+Kolkata,2019,Murder,3836
+Kolkata,2020,Murder,3775
+Kolkata,2021,Murder,3838
+Kolkata,2022,Murder,4030
+Kolkata,2023,Murder,4178
+Kolkata,2024,Murder,4086
+Kolkata,2025,Murder,3915
+Kolkata,2000,Theft,1862
+Kolkata,2001,Theft,1955
+Kolkata,2002,Theft,2130
+Kolkata,2003,Theft,2025
+Kolkata,2004,Theft,1957
+Kolkata,2005,Theft,2013
+Kolkata,2006,Theft,2121
+Kolkata,2007,Theft,2130
+Kolkata,2008,Theft,2281
+Kolkata,2009,Theft,2474
+Kolkata,2010,Theft,2608
+Kolkata,2011,Theft,2495
+Kolkata,2012,Theft,2428
+Kolkata,2013,Theft,2383
+Kolkata,2014,Theft,2573
+Kolkata,2015,Theft,2736
+Kolkata,2016,Theft,2608
+Kolkata,2017,Theft,2686
+Kolkata,2018,Theft,2675
+Kolkata,2019,Theft,2623
+Kolkata,2020,Theft,2539
+Kolkata,2021,Theft,2490
+Kolkata,2022,Theft,2574
+Kolkata,2023,Theft,2629
+Kolkata,2024,Theft,2705
+Kolkata,2025,Theft,2941
+Kolkata,2000,Robbery,3194
+Kolkata,2001,Robbery,3043
+Kolkata,2002,Robbery,2952
+Kolkata,2003,Robbery,2999
+Kolkata,2004,Robbery,3169
+Kolkata,2005,Robbery,3122
+Kolkata,2006,Robbery,3290
+Kolkata,2007,Robbery,3599
+Kolkata,2008,Robbery,3679
+Kolkata,2009,Robbery,3507
+Kolkata,2010,Robbery,3435
+Kolkata,2011,Robbery,3345
+Kolkata,2012,Robbery,3594
+Kolkata,2013,Robbery,3826
+Kolkata,2014,Robbery,3811
+Kolkata,2015,Robbery,3687
+Kolkata,2016,Robbery,3885
+Kolkata,2017,Robbery,4250
+Kolkata,2018,Robbery,4420
+Kolkata,2019,Robbery,4269
+Kolkata,2020,Robbery,4628
+Kolkata,2021,Robbery,4544
+Kolkata,2022,Robbery,4521
+Kolkata,2023,Robbery,4356
+Kolkata,2024,Robbery,4611
+Kolkata,2025,Robbery,4708
+Kolkata,2000,Assault,3594
+Kolkata,2001,Assault,3755
+Kolkata,2002,Assault,3613
+Kolkata,2003,Assault,3775
+Kolkata,2004,Assault,3714
+Kolkata,2005,Assault,4081
+Kolkata,2006,Assault,4353
+Kolkata,2007,Assault,4364
+Kolkata,2008,Assault,4174
+Kolkata,2009,Assault,4358
+Kolkata,2010,Assault,4420
+Kolkata,2011,Assault,4299
+Kolkata,2012,Assault,4224
+Kolkata,2013,Assault,4378
+Kolkata,2014,Assault,4479
+Kolkata,2015,Assault,4379
+Kolkata,2016,Assault,4289
+Kolkata,2017,Assault,4146
+Kolkata,2018,Assault,4226
+Kolkata,2019,Assault,4486
+Kolkata,2020,Assault,4723
+Kolkata,2021,Assault,4847
+Kolkata,2022,Assault,5252
+Kolkata,2023,Assault,5070
+Kolkata,2024,Assault,5087
+Kolkata,2025,Assault,5127
+Kolkata,2000,Kidnapping,2283
+Kolkata,2001,Kidnapping,2335
+Kolkata,2002,Kidnapping,2240
+Kolkata,2003,Kidnapping,2135
+Kolkata,2004,Kidnapping,2290
+Kolkata,2005,Kidnapping,2248
+Kolkata,2006,Kidnapping,2224
+Kolkata,2007,Kidnapping,2116
+Kolkata,2008,Kidnapping,2126
+Kolkata,2009,Kidnapping,2302
+Kolkata,2010,Kidnapping,2318
+Kolkata,2011,Kidnapping,2365
+Kolkata,2012,Kidnapping,2422
+Kolkata,2013,Kidnapping,2409
+Kolkata,2014,Kidnapping,2498
+Kolkata,2015,Kidnapping,2508
+Kolkata,2016,Kidnapping,2401
+Kolkata,2017,Kidnapping,2469
+Kolkata,2018,Kidnapping,2577
+Kolkata,2019,Kidnapping,2711
+Kolkata,2020,Kidnapping,2586
+Kolkata,2021,Kidnapping,2567
+Kolkata,2022,Kidnapping,2524
+Kolkata,2023,Kidnapping,2542
+Kolkata,2024,Kidnapping,2471
+Kolkata,2025,Kidnapping,2483
+Kolkata,2000,Burglary,898
+Kolkata,2001,Burglary,970
+Kolkata,2002,Burglary,958
+Kolkata,2003,Burglary,977
+Kolkata,2004,Burglary,979
+Kolkata,2005,Burglary,973
+Kolkata,2006,Burglary,1060
+Kolkata,2007,Burglary,1116
+Kolkata,2008,Burglary,1066
+Kolkata,2009,Burglary,1073
+Kolkata,2010,Burglary,1023
+Kolkata,2011,Burglary,1051
+Kolkata,2012,Burglary,1014
+Kolkata,2013,Burglary,1016
+Kolkata,2014,Burglary,998
+Kolkata,2015,Burglary,1094
+Kolkata,2016,Burglary,1178
+Kolkata,2017,Burglary,1130
+Kolkata,2018,Burglary,1183
+Kolkata,2019,Burglary,1252
+Kolkata,2020,Burglary,1282
+Kolkata,2021,Burglary,1385
+Kolkata,2022,Burglary,1403
+Kolkata,2023,Burglary,1355
+Kolkata,2024,Burglary,1328
+Kolkata,2025,Burglary,1434
+Kolkata,2000,Cyber Crime,339
+Kolkata,2001,Cyber Crime,345
+Kolkata,2002,Cyber Crime,345
+Kolkata,2003,Cyber Crime,332
+Kolkata,2004,Cyber Crime,340
+Kolkata,2005,Cyber Crime,325
+Kolkata,2006,Cyber Crime,332
+Kolkata,2007,Cyber Crime,338
+Kolkata,2008,Cyber Crime,345
+Kolkata,2009,Cyber Crime,371
+Kolkata,2010,Cyber Crime,395
+Kolkata,2011,Cyber Crime,409
+Kolkata,2012,Cyber Crime,395
+Kolkata,2013,Cyber Crime,395
+Kolkata,2014,Cyber Crime,434
+Kolkata,2015,Cyber Crime,457
+Kolkata,2016,Cyber Crime,480
+Kolkata,2017,Cyber Crime,481
+Kolkata,2018,Cyber Crime,510
+Kolkata,2019,Cyber Crime,484
+Kolkata,2020,Cyber Crime,509
+Kolkata,2021,Cyber Crime,547
+Kolkata,2022,Cyber Crime,532
+Kolkata,2023,Cyber Crime,580
+Kolkata,2024,Cyber Crime,630
+Kolkata,2025,Cyber Crime,644
+Kolkata,2000,Domestic Violence,707
+Kolkata,2001,Domestic Violence,739
+Kolkata,2002,Domestic Violence,776
+Kolkata,2003,Domestic Violence,817
+Kolkata,2004,Domestic Violence,897
+Kolkata,2005,Domestic Violence,986
+Kolkata,2006,Domestic Violence,1011
+Kolkata,2007,Domestic Violence,964
+Kolkata,2008,Domestic Violence,1057
+Kolkata,2009,Domestic Violence,1067
+Kolkata,2010,Domestic Violence,1151
+Kolkata,2011,Domestic Violence,1196
+Kolkata,2012,Domestic Violence,1268
+Kolkata,2013,Domestic Violence,1243
+Kolkata,2014,Domestic Violence,1256
+Kolkata,2015,Domestic Violence,1370
+Kolkata,2016,Domestic Violence,1444
+Kolkata,2017,Domestic Violence,1492
+Kolkata,2018,Domestic Violence,1455
+Kolkata,2019,Domestic Violence,1452
+Kolkata,2020,Domestic Violence,1432
+Kolkata,2021,Domestic Violence,1394
+Kolkata,2022,Domestic Violence,1342
+Kolkata,2023,Domestic Violence,1436
+Kolkata,2024,Domestic Violence,1567
+Kolkata,2025,Domestic Violence,1528
+Kolkata,2000,Fraud,3942
+Kolkata,2001,Fraud,3803
+Kolkata,2002,Fraud,4067
+Kolkata,2003,Fraud,3894
+Kolkata,2004,Fraud,3830
+Kolkata,2005,Fraud,3818
+Kolkata,2006,Fraud,3739
+Kolkata,2007,Fraud,3720
+Kolkata,2008,Fraud,3621
+Kolkata,2009,Fraud,3611
+Kolkata,2010,Fraud,3756
+Kolkata,2011,Fraud,4062
+Kolkata,2012,Fraud,4168
+Kolkata,2013,Fraud,4333
+Kolkata,2014,Fraud,4617
+Kolkata,2015,Fraud,4924
+Kolkata,2016,Fraud,4947
+Kolkata,2017,Fraud,5278
+Kolkata,2018,Fraud,5355
+Kolkata,2019,Fraud,5224
+Kolkata,2020,Fraud,5072
+Kolkata,2021,Fraud,5557
+Kolkata,2022,Fraud,5450
+Kolkata,2023,Fraud,5542
+Kolkata,2024,Fraud,5441
+Kolkata,2025,Fraud,5403
+Kolkata,2000,Drug Trafficking,4665
+Kolkata,2001,Drug Trafficking,4728
+Kolkata,2002,Drug Trafficking,4615
+Kolkata,2003,Drug Trafficking,5000
+Kolkata,2004,Drug Trafficking,5015
+Kolkata,2005,Drug Trafficking,5235
+Kolkata,2006,Drug Trafficking,5413
+Kolkata,2007,Drug Trafficking,5906
+Kolkata,2008,Drug Trafficking,5981
+Kolkata,2009,Drug Trafficking,6332
+Kolkata,2010,Drug Trafficking,6813
+Kolkata,2011,Drug Trafficking,7167
+Kolkata,2012,Drug Trafficking,7213
+Kolkata,2013,Drug Trafficking,7723
+Kolkata,2014,Drug Trafficking,8388
+Kolkata,2015,Drug Trafficking,8838
+Kolkata,2016,Drug Trafficking,8486
+Kolkata,2017,Drug Trafficking,8448
+Kolkata,2018,Drug Trafficking,8689
+Kolkata,2019,Drug Trafficking,9123
+Kolkata,2020,Drug Trafficking,9715
+Kolkata,2021,Drug Trafficking,10191
+Kolkata,2022,Drug Trafficking,10155
+Kolkata,2023,Drug Trafficking,10538
+Kolkata,2024,Drug Trafficking,11225
+Kolkata,2025,Drug Trafficking,10925
+Pune,2000,Murder,2914
+Pune,2001,Murder,2964
+Pune,2002,Murder,3055
+Pune,2003,Murder,3247
+Pune,2004,Murder,3409
+Pune,2005,Murder,3705
+Pune,2006,Murder,3825
+Pune,2007,Murder,4112
+Pune,2008,Murder,4099
+Pune,2009,Murder,3942
+Pune,2010,Murder,3924
+Pune,2011,Murder,4264
+Pune,2012,Murder,4609
+Pune,2013,Murder,4576
+Pune,2014,Murder,4797
+Pune,2015,Murder,4607
+Pune,2016,Murder,4474
+Pune,2017,Murder,4788
+Pune,2018,Murder,5244
+Pune,2019,Murder,5514
+Pune,2020,Murder,6028
+Pune,2021,Murder,6349
+Pune,2022,Murder,6061
+Pune,2023,Murder,6634
+Pune,2024,Murder,7208
+Pune,2025,Murder,7643
+Pune,2000,Theft,3236
+Pune,2001,Theft,3135
+Pune,2002,Theft,3141
+Pune,2003,Theft,3186
+Pune,2004,Theft,3103
+Pune,2005,Theft,2983
+Pune,2006,Theft,3251
+Pune,2007,Theft,3328
+Pune,2008,Theft,3253
+Pune,2009,Theft,3452
+Pune,2010,Theft,3633
+Pune,2011,Theft,3939
+Pune,2012,Theft,4227
+Pune,2013,Theft,4332
+Pune,2014,Theft,4743
+Pune,2015,Theft,5187
+Pune,2016,Theft,5087
+Pune,2017,Theft,5074
+Pune,2018,Theft,5575
+Pune,2019,Theft,5410
+Pune,2020,Theft,5182
+Pune,2021,Theft,5285
+Pune,2022,Theft,5733
+Pune,2023,Theft,6135
+Pune,2024,Theft,6546
+Pune,2025,Theft,6516
+Pune,2000,Robbery,1261
+Pune,2001,Robbery,1356
+Pune,2002,Robbery,1391
+Pune,2003,Robbery,1355
+Pune,2004,Robbery,1360
+Pune,2005,Robbery,1440
+Pune,2006,Robbery,1382
+Pune,2007,Robbery,1416
+Pune,2008,Robbery,1509
+Pune,2009,Robbery,1554
+Pune,2010,Robbery,1648
+Pune,2011,Robbery,1752
+Pune,2012,Robbery,1782
+Pune,2013,Robbery,1901
+Pune,2014,Robbery,1837
+Pune,2015,Robbery,1880
+Pune,2016,Robbery,1957
+Pune,2017,Robbery,2125
+Pune,2018,Robbery,2120
+Pune,2019,Robbery,2054
+Pune,2020,Robbery,2153
+Pune,2021,Robbery,2270
+Pune,2022,Robbery,2361
+Pune,2023,Robbery,2277
+Pune,2024,Robbery,2402
+Pune,2025,Robbery,2406
+Pune,2000,Assault,4679
+Pune,2001,Assault,4857
+Pune,2002,Assault,5287
+Pune,2003,Assault,5805
+Pune,2004,Assault,6214
+Pune,2005,Assault,6778
+Pune,2006,Assault,6788
+Pune,2007,Assault,6461
+Pune,2008,Assault,6205
+Pune,2009,Assault,6464
+Pune,2010,Assault,6728
+Pune,2011,Assault,7363
+Pune,2012,Assault,8061
+Pune,2013,Assault,8033
+Pune,2014,Assault,8043
+Pune,2015,Assault,8124
+Pune,2016,Assault,8791
+Pune,2017,Assault,9565
+Pune,2018,Assault,10273
+Pune,2019,Assault,11167
+Pune,2020,Assault,12157
+Pune,2021,Assault,11952
+Pune,2022,Assault,11966
+Pune,2023,Assault,11780
+Pune,2024,Assault,11795
+Pune,2025,Assault,11904
+Pune,2000,Kidnapping,2926
+Pune,2001,Kidnapping,2906
+Pune,2002,Kidnapping,3144
+Pune,2003,Kidnapping,3451
+Pune,2004,Kidnapping,3748
+Pune,2005,Kidnapping,3952
+Pune,2006,Kidnapping,3869
+Pune,2007,Kidnapping,3844
+Pune,2008,Kidnapping,3803
+Pune,2009,Kidnapping,4004
+Pune,2010,Kidnapping,4029
+Pune,2011,Kidnapping,3860
+Pune,2012,Kidnapping,4234
+Pune,2013,Kidnapping,4607
+Pune,2014,Kidnapping,4724
+Pune,2015,Kidnapping,5092
+Pune,2016,Kidnapping,5002
+Pune,2017,Kidnapping,5496
+Pune,2018,Kidnapping,5890
+Pune,2019,Kidnapping,5625
+Pune,2020,Kidnapping,6110
+Pune,2021,Kidnapping,6595
+Pune,2022,Kidnapping,6476
+Pune,2023,Kidnapping,6604
+Pune,2024,Kidnapping,6745
+Pune,2025,Kidnapping,6757
+Pune,2000,Burglary,4972
+Pune,2001,Burglary,5185
+Pune,2002,Burglary,5372
+Pune,2003,Burglary,5821
+Pune,2004,Burglary,6143
+Pune,2005,Burglary,6563
+Pune,2006,Burglary,6267
+Pune,2007,Burglary,6656
+Pune,2008,Burglary,6853
+Pune,2009,Burglary,7364
+Pune,2010,Burglary,7174
+Pune,2011,Burglary,7378
+Pune,2012,Burglary,7900
+Pune,2013,Burglary,8601
+Pune,2014,Burglary,9458
+Pune,2015,Burglary,9368
+Pune,2016,Burglary,9285
+Pune,2017,Burglary,8916
+Pune,2018,Burglary,9422
+Pune,2019,Burglary,9522
+Pune,2020,Burglary,10004
+Pune,2021,Burglary,10471
+Pune,2022,Burglary,10299
+Pune,2023,Burglary,10285
+Pune,2024,Burglary,10947
+Pune,2025,Burglary,11980
+Pune,2000,Cyber Crime,4757
+Pune,2001,Cyber Crime,4600
+Pune,2002,Cyber Crime,4741
+Pune,2003,Cyber Crime,4735
+Pune,2004,Cyber Crime,5153
+Pune,2005,Cyber Crime,5010
+Pune,2006,Cyber Crime,4842
+Pune,2007,Cyber Crime,5181
+Pune,2008,Cyber Crime,5141
+Pune,2009,Cyber Crime,5497
+Pune,2010,Cyber Crime,5463
+Pune,2011,Cyber Crime,5699
+Pune,2012,Cyber Crime,5435
+Pune,2013,Cyber Crime,5939
+Pune,2014,Cyber Crime,5813
+Pune,2015,Cyber Crime,5845
+Pune,2016,Cyber Crime,5711
+Pune,2017,Cyber Crime,5443
+Pune,2018,Cyber Crime,5869
+Pune,2019,Cyber Crime,6382
+Pune,2020,Cyber Crime,6484
+Pune,2021,Cyber Crime,6165
+Pune,2022,Cyber Crime,6696
+Pune,2023,Cyber Crime,6726
+Pune,2024,Cyber Crime,7374
+Pune,2025,Cyber Crime,8007
+Pune,2000,Domestic Violence,3588
+Pune,2001,Domestic Violence,3700
+Pune,2002,Domestic Violence,3618
+Pune,2003,Domestic Violence,3721
+Pune,2004,Domestic Violence,3903
+Pune,2005,Domestic Violence,4040
+Pune,2006,Domestic Violence,4087
+Pune,2007,Domestic Violence,4209
+Pune,2008,Domestic Violence,4581
+Pune,2009,Domestic Violence,4386
+Pune,2010,Domestic Violence,4529
+Pune,2011,Domestic Violence,4430
+Pune,2012,Domestic Violence,4263
+Pune,2013,Domestic Violence,4649
+Pune,2014,Domestic Violence,4601
+Pune,2015,Domestic Violence,4717
+Pune,2016,Domestic Violence,4983
+Pune,2017,Domestic Violence,5059
+Pune,2018,Domestic Violence,5113
+Pune,2019,Domestic Violence,5098
+Pune,2020,Domestic Violence,5338
+Pune,2021,Domestic Violence,5313
+Pune,2022,Domestic Violence,5246
+Pune,2023,Domestic Violence,5630
+Pune,2024,Domestic Violence,6089
+Pune,2025,Domestic Violence,6303
+Pune,2000,Fraud,3140
+Pune,2001,Fraud,3146
+Pune,2002,Fraud,2992
+Pune,2003,Fraud,3247
+Pune,2004,Fraud,3552
+Pune,2005,Fraud,3624
+Pune,2006,Fraud,3874
+Pune,2007,Fraud,4125
+Pune,2008,Fraud,4317
+Pune,2009,Fraud,4374
+Pune,2010,Fraud,4341
+Pune,2011,Fraud,4134
+Pune,2012,Fraud,4032
+Pune,2013,Fraud,4428
+Pune,2014,Fraud,4617
+Pune,2015,Fraud,4921
+Pune,2016,Fraud,5205
+Pune,2017,Fraud,5228
+Pune,2018,Fraud,5356
+Pune,2019,Fraud,5413
+Pune,2020,Fraud,5266
+Pune,2021,Fraud,5608
+Pune,2022,Fraud,5771
+Pune,2023,Fraud,5760
+Pune,2024,Fraud,6189
+Pune,2025,Fraud,6294
+Pune,2000,Drug Trafficking,3074
+Pune,2001,Drug Trafficking,3349
+Pune,2002,Drug Trafficking,3642
+Pune,2003,Drug Trafficking,3490
+Pune,2004,Drug Trafficking,3450
+Pune,2005,Drug Trafficking,3358
+Pune,2006,Drug Trafficking,3247
+Pune,2007,Drug Trafficking,3531
+Pune,2008,Drug Trafficking,3643
+Pune,2009,Drug Trafficking,3861
+Pune,2010,Drug Trafficking,3811
+Pune,2011,Drug Trafficking,4126
+Pune,2012,Drug Trafficking,3967
+Pune,2013,Drug Trafficking,4148
+Pune,2014,Drug Trafficking,4184
+Pune,2015,Drug Trafficking,4583
+Pune,2016,Drug Trafficking,4425
+Pune,2017,Drug Trafficking,4837
+Pune,2018,Drug Trafficking,5157
+Pune,2019,Drug Trafficking,5650
+Pune,2020,Drug Trafficking,5594
+Pune,2021,Drug Trafficking,5898
+Pune,2022,Drug Trafficking,6279
+Pune,2023,Drug Trafficking,6339
+Pune,2024,Drug Trafficking,6457
+Pune,2025,Drug Trafficking,6153
+Coimbatore,2000,Murder,3719
+Coimbatore,2001,Murder,4031
+Coimbatore,2002,Murder,4008
+Coimbatore,2003,Murder,4092
+Coimbatore,2004,Murder,4043
+Coimbatore,2005,Murder,4375
+Coimbatore,2006,Murder,4544
+Coimbatore,2007,Murder,4943
+Coimbatore,2008,Murder,5300
+Coimbatore,2009,Murder,5045
+Coimbatore,2010,Murder,4824
+Coimbatore,2011,Murder,4779
+Coimbatore,2012,Murder,5214
+Coimbatore,2013,Murder,5139
+Coimbatore,2014,Murder,5487
+Coimbatore,2015,Murder,5535
+Coimbatore,2016,Murder,5598
+Coimbatore,2017,Murder,5470
+Coimbatore,2018,Murder,5600
+Coimbatore,2019,Murder,5670
+Coimbatore,2020,Murder,6221
+Coimbatore,2021,Murder,5977
+Coimbatore,2022,Murder,5765
+Coimbatore,2023,Murder,5565
+Coimbatore,2024,Murder,5642
+Coimbatore,2025,Murder,5508
+Coimbatore,2000,Theft,1112
+Coimbatore,2001,Theft,1070
+Coimbatore,2002,Theft,1060
+Coimbatore,2003,Theft,1112
+Coimbatore,2004,Theft,1093
+Coimbatore,2005,Theft,1058
+Coimbatore,2006,Theft,1067
+Coimbatore,2007,Theft,1083
+Coimbatore,2008,Theft,1067
+Coimbatore,2009,Theft,1043
+Coimbatore,2010,Theft,1052
+Coimbatore,2011,Theft,1156
+Coimbatore,2012,Theft,1230
+Coimbatore,2013,Theft,1295
+Coimbatore,2014,Theft,1341
+Coimbatore,2015,Theft,1305
+Coimbatore,2016,Theft,1428
+Coimbatore,2017,Theft,1503
+Coimbatore,2018,Theft,1509
+Coimbatore,2019,Theft,1538
+Coimbatore,2020,Theft,1572
+Coimbatore,2021,Theft,1625
+Coimbatore,2022,Theft,1606
+Coimbatore,2023,Theft,1665
+Coimbatore,2024,Theft,1627
+Coimbatore,2025,Theft,1569
+Coimbatore,2000,Robbery,3522
+Coimbatore,2001,Robbery,3819
+Coimbatore,2002,Robbery,4172
+Coimbatore,2003,Robbery,4355
+Coimbatore,2004,Robbery,4140
+Coimbatore,2005,Robbery,4345
+Coimbatore,2006,Robbery,4353
+Coimbatore,2007,Robbery,4273
+Coimbatore,2008,Robbery,4506
+Coimbatore,2009,Robbery,4426
+Coimbatore,2010,Robbery,4393
+Coimbatore,2011,Robbery,4299
+Coimbatore,2012,Robbery,4425
+Coimbatore,2013,Robbery,4843
+Coimbatore,2014,Robbery,4809
+Coimbatore,2015,Robbery,4658
+Coimbatore,2016,Robbery,4759
+Coimbatore,2017,Robbery,4811
+Coimbatore,2018,Robbery,5100
+Coimbatore,2019,Robbery,5301
+Coimbatore,2020,Robbery,5259
+Coimbatore,2021,Robbery,5021
+Coimbatore,2022,Robbery,5195
+Coimbatore,2023,Robbery,5333
+Coimbatore,2024,Robbery,5368
+Coimbatore,2025,Robbery,5184
+Coimbatore,2000,Assault,1356
+Coimbatore,2001,Assault,1361
+Coimbatore,2002,Assault,1299
+Coimbatore,2003,Assault,1280
+Coimbatore,2004,Assault,1225
+Coimbatore,2005,Assault,1319
+Coimbatore,2006,Assault,1298
+Coimbatore,2007,Assault,1329
+Coimbatore,2008,Assault,1267
+Coimbatore,2009,Assault,1259
+Coimbatore,2010,Assault,1214
+Coimbatore,2011,Assault,1209
+Coimbatore,2012,Assault,1300
+Coimbatore,2013,Assault,1371
+Coimbatore,2014,Assault,1384
+Coimbatore,2015,Assault,1499
+Coimbatore,2016,Assault,1512
+Coimbatore,2017,Assault,1483
+Coimbatore,2018,Assault,1473
+Coimbatore,2019,Assault,1459
+Coimbatore,2020,Assault,1516
+Coimbatore,2021,Assault,1514
+Coimbatore,2022,Assault,1501
+Coimbatore,2023,Assault,1614
+Coimbatore,2024,Assault,1649
+Coimbatore,2025,Assault,1682
+Coimbatore,2000,Kidnapping,4487
+Coimbatore,2001,Kidnapping,4878
+Coimbatore,2002,Kidnapping,5036
+Coimbatore,2003,Kidnapping,4997
+Coimbatore,2004,Kidnapping,5191
+Coimbatore,2005,Kidnapping,5124
+Coimbatore,2006,Kidnapping,5575
+Coimbatore,2007,Kidnapping,5712
+Coimbatore,2008,Kidnapping,6031
+Coimbatore,2009,Kidnapping,6307
+Coimbatore,2010,Kidnapping,6074
+Coimbatore,2011,Kidnapping,6388
+Coimbatore,2012,Kidnapping,6823
+Coimbatore,2013,Kidnapping,6572
+Coimbatore,2014,Kidnapping,6726
+Coimbatore,2015,Kidnapping,6979
+Coimbatore,2016,Kidnapping,6904
+Coimbatore,2017,Kidnapping,7514
+Coimbatore,2018,Kidnapping,7511
+Coimbatore,2019,Kidnapping,7802
+Coimbatore,2020,Kidnapping,7958
+Coimbatore,2021,Kidnapping,7675
+Coimbatore,2022,Kidnapping,8241
+Coimbatore,2023,Kidnapping,8392
+Coimbatore,2024,Kidnapping,8551
+Coimbatore,2025,Kidnapping,8619
+Coimbatore,2000,Burglary,3850
+Coimbatore,2001,Burglary,4039
+Coimbatore,2002,Burglary,4274
+Coimbatore,2003,Burglary,4251
+Coimbatore,2004,Burglary,4530
+Coimbatore,2005,Burglary,4441
+Coimbatore,2006,Burglary,4382
+Coimbatore,2007,Burglary,4597
+Coimbatore,2008,Burglary,4699
+Coimbatore,2009,Burglary,4749
+Coimbatore,2010,Burglary,5197
+Coimbatore,2011,Burglary,5214
+Coimbatore,2012,Burglary,5395
+Coimbatore,2013,Burglary,5905
+Coimbatore,2014,Burglary,5815
+Coimbatore,2015,Burglary,6119
+Coimbatore,2016,Burglary,6157
+Coimbatore,2017,Burglary,6437
+Coimbatore,2018,Burglary,6361
+Coimbatore,2019,Burglary,6273
+Coimbatore,2020,Burglary,6114
+Coimbatore,2021,Burglary,6583
+Coimbatore,2022,Burglary,6406
+Coimbatore,2023,Burglary,6538
+Coimbatore,2024,Burglary,7065
+Coimbatore,2025,Burglary,6761
+Coimbatore,2000,Cyber Crime,4096
+Coimbatore,2001,Cyber Crime,4505
+Coimbatore,2002,Cyber Crime,4666
+Coimbatore,2003,Cyber Crime,4664
+Coimbatore,2004,Cyber Crime,4874
+Coimbatore,2005,Cyber Crime,4868
+Coimbatore,2006,Cyber Crime,5193
+Coimbatore,2007,Cyber Crime,5574
+Coimbatore,2008,Cyber Crime,5666
+Coimbatore,2009,Cyber Crime,5418
+Coimbatore,2010,Cyber Crime,5593
+Coimbatore,2011,Cyber Crime,6007
+Coimbatore,2012,Cyber Crime,6539
+Coimbatore,2013,Cyber Crime,6941
+Coimbatore,2014,Cyber Crime,7379
+Coimbatore,2015,Cyber Crime,7082
+Coimbatore,2016,Cyber Crime,7477
+Coimbatore,2017,Cyber Crime,7432
+Coimbatore,2018,Cyber Crime,7590
+Coimbatore,2019,Cyber Crime,7325
+Coimbatore,2020,Cyber Crime,7761
+Coimbatore,2021,Cyber Crime,8198
+Coimbatore,2022,Cyber Crime,7908
+Coimbatore,2023,Cyber Crime,8376
+Coimbatore,2024,Cyber Crime,8408
+Coimbatore,2025,Cyber Crime,8877
+Coimbatore,2000,Domestic Violence,380
+Coimbatore,2001,Domestic Violence,391
+Coimbatore,2002,Domestic Violence,387
+Coimbatore,2003,Domestic Violence,395
+Coimbatore,2004,Domestic Violence,375
+Coimbatore,2005,Domestic Violence,378
+Coimbatore,2006,Domestic Violence,388
+Coimbatore,2007,Domestic Violence,419
+Coimbatore,2008,Domestic Violence,421
+Coimbatore,2009,Domestic Violence,416
+Coimbatore,2010,Domestic Violence,427
+Coimbatore,2011,Domestic Violence,441
+Coimbatore,2012,Domestic Violence,443
+Coimbatore,2013,Domestic Violence,456
+Coimbatore,2014,Domestic Violence,499
+Coimbatore,2015,Domestic Violence,538
+Coimbatore,2016,Domestic Violence,590
+Coimbatore,2017,Domestic Violence,600
+Coimbatore,2018,Domestic Violence,579
+Coimbatore,2019,Domestic Violence,552
+Coimbatore,2020,Domestic Violence,570
+Coimbatore,2021,Domestic Violence,586
+Coimbatore,2022,Domestic Violence,623
+Coimbatore,2023,Domestic Violence,604
+Coimbatore,2024,Domestic Violence,645
+Coimbatore,2025,Domestic Violence,640
+Coimbatore,2000,Fraud,3529
+Coimbatore,2001,Fraud,3493
+Coimbatore,2002,Fraud,3710
+Coimbatore,2003,Fraud,3841
+Coimbatore,2004,Fraud,4196
+Coimbatore,2005,Fraud,4039
+Coimbatore,2006,Fraud,3948
+Coimbatore,2007,Fraud,4147
+Coimbatore,2008,Fraud,4001
+Coimbatore,2009,Fraud,4158
+Coimbatore,2010,Fraud,4226
+Coimbatore,2011,Fraud,4628
+Coimbatore,2012,Fraud,4851
+Coimbatore,2013,Fraud,5082
+Coimbatore,2014,Fraud,5229
+Coimbatore,2015,Fraud,5341
+Coimbatore,2016,Fraud,5120
+Coimbatore,2017,Fraud,5097
+Coimbatore,2018,Fraud,4873
+Coimbatore,2019,Fraud,5202
+Coimbatore,2020,Fraud,5070
+Coimbatore,2021,Fraud,5082
+Coimbatore,2022,Fraud,5373
+Coimbatore,2023,Fraud,5477
+Coimbatore,2024,Fraud,5783
+Coimbatore,2025,Fraud,6032
+Coimbatore,2000,Drug Trafficking,768
+Coimbatore,2001,Drug Trafficking,833
+Coimbatore,2002,Drug Trafficking,856
+Coimbatore,2003,Drug Trafficking,852
+Coimbatore,2004,Drug Trafficking,909
+Coimbatore,2005,Drug Trafficking,909
+Coimbatore,2006,Drug Trafficking,927
+Coimbatore,2007,Drug Trafficking,911
+Coimbatore,2008,Drug Trafficking,984
+Coimbatore,2009,Drug Trafficking,1063
+Coimbatore,2010,Drug Trafficking,1142
+Coimbatore,2011,Drug Trafficking,1172
+Coimbatore,2012,Drug Trafficking,1183
+Coimbatore,2013,Drug Trafficking,1126
+Coimbatore,2014,Drug Trafficking,1214
+Coimbatore,2015,Drug Trafficking,1235
+Coimbatore,2016,Drug Trafficking,1340
+Coimbatore,2017,Drug Trafficking,1470
+Coimbatore,2018,Drug Trafficking,1532
+Coimbatore,2019,Drug Trafficking,1534
+Coimbatore,2020,Drug Trafficking,1630
+Coimbatore,2021,Drug Trafficking,1718
+Coimbatore,2022,Drug Trafficking,1887
+Coimbatore,2023,Drug Trafficking,1880
+Coimbatore,2024,Drug Trafficking,2037
+Coimbatore,2025,Drug Trafficking,2116
+Madurai,2000,Murder,3607
+Madurai,2001,Murder,3666
+Madurai,2002,Murder,3609
+Madurai,2003,Murder,3485
+Madurai,2004,Murder,3500
+Madurai,2005,Murder,3361
+Madurai,2006,Murder,3397
+Madurai,2007,Murder,3553
+Madurai,2008,Murder,3790
+Madurai,2009,Murder,3727
+Madurai,2010,Murder,3956
+Madurai,2011,Murder,4227
+Madurai,2012,Murder,4196
+Madurai,2013,Murder,4193
+Madurai,2014,Murder,4264
+Madurai,2015,Murder,4337
+Madurai,2016,Murder,4686
+Madurai,2017,Murder,5139
+Madurai,2018,Murder,5614
+Madurai,2019,Murder,5874
+Madurai,2020,Murder,5817
+Madurai,2021,Murder,6319
+Madurai,2022,Murder,6896
+Madurai,2023,Murder,6999
+Madurai,2024,Murder,6738
+Madurai,2025,Murder,7064
+Madurai,2000,Theft,4646
+Madurai,2001,Theft,4505
+Madurai,2002,Theft,4677
+Madurai,2003,Theft,4462
+Madurai,2004,Theft,4442
+Madurai,2005,Theft,4387
+Madurai,2006,Theft,4781
+Madurai,2007,Theft,4744
+Madurai,2008,Theft,4806
+Madurai,2009,Theft,4570
+Madurai,2010,Theft,4973
+Madurai,2011,Theft,4761
+Madurai,2012,Theft,4613
+Madurai,2013,Theft,4734
+Madurai,2014,Theft,5030
+Madurai,2015,Theft,4882
+Madurai,2016,Theft,5296
+Madurai,2017,Theft,5388
+Madurai,2018,Theft,5525
+Madurai,2019,Theft,5566
+Madurai,2020,Theft,6088
+Madurai,2021,Theft,5967
+Madurai,2022,Theft,6161
+Madurai,2023,Theft,6195
+Madurai,2024,Theft,6765
+Madurai,2025,Theft,7142
+Madurai,2000,Robbery,310
+Madurai,2001,Robbery,339
+Madurai,2002,Robbery,329
+Madurai,2003,Robbery,359
+Madurai,2004,Robbery,378
+Madurai,2005,Robbery,406
+Madurai,2006,Robbery,431
+Madurai,2007,Robbery,416
+Madurai,2008,Robbery,421
+Madurai,2009,Robbery,462
+Madurai,2010,Robbery,456
+Madurai,2011,Robbery,482
+Madurai,2012,Robbery,464
+Madurai,2013,Robbery,484
+Madurai,2014,Robbery,467
+Madurai,2015,Robbery,501
+Madurai,2016,Robbery,533
+Madurai,2017,Robbery,566
+Madurai,2018,Robbery,610
+Madurai,2019,Robbery,613
+Madurai,2020,Robbery,670
+Madurai,2021,Robbery,692
+Madurai,2022,Robbery,727
+Madurai,2023,Robbery,757
+Madurai,2024,Robbery,754
+Madurai,2025,Robbery,800
+Madurai,2000,Assault,4021
+Madurai,2001,Assault,4020
+Madurai,2002,Assault,4227
+Madurai,2003,Assault,4243
+Madurai,2004,Assault,4660
+Madurai,2005,Assault,4475
+Madurai,2006,Assault,4826
+Madurai,2007,Assault,4793
+Madurai,2008,Assault,5060
+Madurai,2009,Assault,5435
+Madurai,2010,Assault,5839
+Madurai,2011,Assault,6191
+Madurai,2012,Assault,6529
+Madurai,2013,Assault,7083
+Madurai,2014,Assault,7308
+Madurai,2015,Assault,7217
+Madurai,2016,Assault,7853
+Madurai,2017,Assault,8461
+Madurai,2018,Assault,8233
+Madurai,2019,Assault,8901
+Madurai,2020,Assault,8597
+Madurai,2021,Assault,8929
+Madurai,2022,Assault,9004
+Madurai,2023,Assault,9736
+Madurai,2024,Assault,10002
+Madurai,2025,Assault,10341
+Madurai,2000,Kidnapping,600
+Madurai,2001,Kidnapping,584
+Madurai,2002,Kidnapping,576
+Madurai,2003,Kidnapping,622
+Madurai,2004,Kidnapping,598
+Madurai,2005,Kidnapping,590
+Madurai,2006,Kidnapping,607
+Madurai,2007,Kidnapping,648
+Madurai,2008,Kidnapping,641
+Madurai,2009,Kidnapping,672
+Madurai,2010,Kidnapping,649
+Madurai,2011,Kidnapping,644
+Madurai,2012,Kidnapping,677
+Madurai,2013,Kidnapping,690
+Madurai,2014,Kidnapping,673
+Madurai,2015,Kidnapping,712
+Madurai,2016,Kidnapping,748
+Madurai,2017,Kidnapping,744
+Madurai,2018,Kidnapping,791
+Madurai,2019,Kidnapping,808
+Madurai,2020,Kidnapping,886
+Madurai,2021,Kidnapping,853
+Madurai,2022,Kidnapping,811
+Madurai,2023,Kidnapping,803
+Madurai,2024,Kidnapping,864
+Madurai,2025,Kidnapping,919
+Madurai,2000,Burglary,4574
+Madurai,2001,Burglary,4749
+Madurai,2002,Burglary,5004
+Madurai,2003,Burglary,5329
+Madurai,2004,Burglary,5355
+Madurai,2005,Burglary,5117
+Madurai,2006,Burglary,4913
+Madurai,2007,Burglary,4682
+Madurai,2008,Burglary,4759
+Madurai,2009,Burglary,4999
+Madurai,2010,Burglary,5423
+Madurai,2011,Burglary,5740
+Madurai,2012,Burglary,5500
+Madurai,2013,Burglary,5681
+Madurai,2014,Burglary,5609
+Madurai,2015,Burglary,5686
+Madurai,2016,Burglary,6135
+Madurai,2017,Burglary,5906
+Madurai,2018,Burglary,6280
+Madurai,2019,Burglary,6220
+Madurai,2020,Burglary,6546
+Madurai,2021,Burglary,6359
+Madurai,2022,Burglary,6518
+Madurai,2023,Burglary,6631
+Madurai,2024,Burglary,7205
+Madurai,2025,Burglary,7240
+Madurai,2000,Cyber Crime,3507
+Madurai,2001,Cyber Crime,3834
+Madurai,2002,Cyber Crime,4118
+Madurai,2003,Cyber Crime,4497
+Madurai,2004,Cyber Crime,4338
+Madurai,2005,Cyber Crime,4319
+Madurai,2006,Cyber Crime,4263
+Madurai,2007,Cyber Crime,4071
+Madurai,2008,Cyber Crime,3929
+Madurai,2009,Cyber Crime,3848
+Madurai,2010,Cyber Crime,4013
+Madurai,2011,Cyber Crime,4004
+Madurai,2012,Cyber Crime,4135
+Madurai,2013,Cyber Crime,4145
+Madurai,2014,Cyber Crime,4102
+Madurai,2015,Cyber Crime,4106
+Madurai,2016,Cyber Crime,4258
+Madurai,2017,Cyber Crime,4565
+Madurai,2018,Cyber Crime,4626
+Madurai,2019,Cyber Crime,4721
+Madurai,2020,Cyber Crime,4727
+Madurai,2021,Cyber Crime,4998
+Madurai,2022,Cyber Crime,5113
+Madurai,2023,Cyber Crime,5290
+Madurai,2024,Cyber Crime,5075
+Madurai,2025,Cyber Crime,4931
+Madurai,2000,Domestic Violence,1759
+Madurai,2001,Domestic Violence,1773
+Madurai,2002,Domestic Violence,1759
+Madurai,2003,Domestic Violence,1716
+Madurai,2004,Domestic Violence,1830
+Madurai,2005,Domestic Violence,1834
+Madurai,2006,Domestic Violence,1869
+Madurai,2007,Domestic Violence,1783
+Madurai,2008,Domestic Violence,1857
+Madurai,2009,Domestic Violence,1921
+Madurai,2010,Domestic Violence,1825
+Madurai,2011,Domestic Violence,1789
+Madurai,2012,Domestic Violence,1827
+Madurai,2013,Domestic Violence,1778
+Madurai,2014,Domestic Violence,1796
+Madurai,2015,Domestic Violence,1815
+Madurai,2016,Domestic Violence,1795
+Madurai,2017,Domestic Violence,1968
+Madurai,2018,Domestic Violence,2061
+Madurai,2019,Domestic Violence,2090
+Madurai,2020,Domestic Violence,2053
+Madurai,2021,Domestic Violence,1985
+Madurai,2022,Domestic Violence,1908
+Madurai,2023,Domestic Violence,1900
+Madurai,2024,Domestic Violence,1973
+Madurai,2025,Domestic Violence,2023
+Madurai,2000,Fraud,4507
+Madurai,2001,Fraud,4441
+Madurai,2002,Fraud,4791
+Madurai,2003,Fraud,4865
+Madurai,2004,Fraud,4722
+Madurai,2005,Fraud,4814
+Madurai,2006,Fraud,5058
+Madurai,2007,Fraud,4816
+Madurai,2008,Fraud,4844
+Madurai,2009,Fraud,4852
+Madurai,2010,Fraud,5012
+Madurai,2011,Fraud,5361
+Madurai,2012,Fraud,5707
+Madurai,2013,Fraud,5804
+Madurai,2014,Fraud,5928
+Madurai,2015,Fraud,5897
+Madurai,2016,Fraud,6390
+Madurai,2017,Fraud,6946
+Madurai,2018,Fraud,7149
+Madurai,2019,Fraud,7192
+Madurai,2020,Fraud,7116
+Madurai,2021,Fraud,6765
+Madurai,2022,Fraud,6838
+Madurai,2023,Fraud,7384
+Madurai,2024,Fraud,7372
+Madurai,2025,Fraud,7982
+Madurai,2000,Drug Trafficking,2408
+Madurai,2001,Drug Trafficking,2463
+Madurai,2002,Drug Trafficking,2577
+Madurai,2003,Drug Trafficking,2464
+Madurai,2004,Drug Trafficking,2508
+Madurai,2005,Drug Trafficking,2521
+Madurai,2006,Drug Trafficking,2607
+Madurai,2007,Drug Trafficking,2762
+Madurai,2008,Drug Trafficking,2902
+Madurai,2009,Drug Trafficking,2985
+Madurai,2010,Drug Trafficking,3167
+Madurai,2011,Drug Trafficking,3379
+Madurai,2012,Drug Trafficking,3318
+Madurai,2013,Drug Trafficking,3382
+Madurai,2014,Drug Trafficking,3253
+Madurai,2015,Drug Trafficking,3525
+Madurai,2016,Drug Trafficking,3632
+Madurai,2017,Drug Trafficking,3914
+Madurai,2018,Drug Trafficking,3888
+Madurai,2019,Drug Trafficking,3814
+Madurai,2020,Drug Trafficking,4092
+Madurai,2021,Drug Trafficking,4291
+Madurai,2022,Drug Trafficking,4684
+Madurai,2023,Drug Trafficking,4455
+Madurai,2024,Drug Trafficking,4835
+Madurai,2025,Drug Trafficking,5306
